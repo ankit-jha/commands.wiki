@@ -18,6 +18,8 @@ git config -l
 
 git branch #Shows what branch you are on 
 
+git branch -m newname #Rename the branch
+
 git checkout -b dev_new # Creates a new branch
 
 git remote rename origin new_origin
