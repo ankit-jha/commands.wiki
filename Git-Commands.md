@@ -1,6 +1,6 @@
 # Git Commands
 
-## For editing configuration
+## Config commands
 
 git config --global user.name "My name is..."
 
