@@ -1,5 +1,3 @@
-# Homebrew Commands
-
 ruby -e "$(curl -fsSL "https://raw.githubusercontent.com/Homebrew/install/master/install)" # Installs HomeBrew
 
 brew cask  # Installs Cask if it's not there otherwise shows all commands
