@@ -1,5 +1,3 @@
-# Git Commands
-
 ## Config commands
 
 git config --global user.name "My name is..."
