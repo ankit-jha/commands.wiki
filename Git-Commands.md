@@ -8,7 +8,7 @@ git config --global -e
 
 git config user.name "My name for this project is..." on your local project folder.
 
-git config user.name my_email@domain.com on your local project fold
+git config user.email my_email@domain.com on your local project fold
 
 git config -e 
 
