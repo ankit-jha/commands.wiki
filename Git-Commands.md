@@ -36,6 +36,10 @@ git remote rename origin new_origin
 
 git remote add upstream url
 
+## Reset commands
+
+git reset --hard origin/master # This resets your local master in sync with remote branch origin/master 
+
 ## Other Frequently Git Used Commands
 
 git log --follow filename # Shows commit only for that specific file
