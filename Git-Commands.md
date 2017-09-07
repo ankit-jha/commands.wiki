@@ -42,6 +42,8 @@ git reset --hard origin/master # This resets your local master in sync with remo
 
 ## Other Frequently Git Used Commands
 
+git add --patch # Displays changes to be indexed(staged) in form chunks. Makes indexing process easy.
+
 git log --follow filename # Shows commit only for that specific file
 
 git push -u origin dev_new  #The first time that you push dev_new branch it sets up the association between your branch and the one at origin.
