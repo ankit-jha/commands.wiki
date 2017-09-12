@@ -42,7 +42,7 @@ git reset --hard origin/master # This resets your local master in sync with remo
 
 ## Other Frequently Git Used Commands
 
-git pull <remote> <branch> # Fetches and merge commits from that remote branch.
+git pull remote branch # Fetches and merge commits from that remote branch.
 
 git branch --set-upstream-to=origin/branch new_branch #Sets up tracking for new_branch with remote origin/branch 
 
