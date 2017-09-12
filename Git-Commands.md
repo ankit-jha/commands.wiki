@@ -24,7 +24,7 @@ git branch -a  #Shows all the branches
 
 git branch -m newname #Rename the branch
 
-git branch --set-upstream-to origin dev_ankit #Creates tracking between remote dev_ankit branch and local dev_ankit branch
+git branch --set-upstream-to=origin/branch new_branch #Sets up tracking for new_branch with remote origin/branch 
 
 ## Checkout commands
 
@@ -43,8 +43,6 @@ git reset --hard origin/master # This resets your local master in sync with remo
 ## Other Frequently Git Used Commands
 
 git pull remote branch # Fetches and merge commits from that remote branch.
-
-git branch --set-upstream-to=origin/branch new_branch #Sets up tracking for new_branch with remote origin/branch 
 
 git clone -b develop git@github.com:ankit-jha/commands.git #Clone a specific branch
 
