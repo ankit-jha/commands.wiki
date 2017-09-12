@@ -44,7 +44,7 @@ git reset --hard origin/master # This resets your local master in sync with remo
 
 git pull <remote> <branch> # Fetches and merge commits from that remote branch.
 
-git branch --set-upstream-to=origin/<branch> <new branch> #Sets up tracking for <new branch> with remote origin/<branch> 
+git branch --set-upstream-to=origin/branch new_branch #Sets up tracking for new_branch with remote origin/branch 
 
 git clone -b develop git@github.com:ankit-jha/commands.git #Clone a specific branch
 
