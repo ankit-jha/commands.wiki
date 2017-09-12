@@ -42,6 +42,12 @@ git reset --hard origin/master # This resets your local master in sync with remo
 
 ## Other Frequently Git Used Commands
 
+git pull <remote> <branch> # Fetches and merge commits from that remote branch.
+
+git branch --set-upstream-to=origin/<branch> <new branch> #Sets up tracking for <new branch> with remote origin/<branch> 
+
+git clone -b develop git@github.com:ankit-jha/commands.git #Clone a specific branch
+
 git add --patch # Displays changes to be indexed(staged) in form chunks. Makes indexing process easy.
 
 git log --follow filename # Shows commit only for that specific file
@@ -50,4 +56,3 @@ git push -u origin dev_new  #The first time that you push dev_new branch it sets
 
 git --no-ff #The --no-ff flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a feature branch and groups together all commits that together added the feature
 
-git clone -b develop git@github.com:ankit-jha/commands.git #Clone a specific branch
