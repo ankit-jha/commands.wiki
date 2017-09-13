@@ -29,7 +29,7 @@ vimrc settings
 
 vi commands
 
-    G # End Of line
+    G # Go to Last line
 
     gg # First Line
 
