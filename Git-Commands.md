@@ -1,18 +1,18 @@
 ## Config commands
 
-git config --global user.name "johndoe"
+**git config --global user.name "johndoe"**
 
-git config --global user.email my_email@domain.com
+**git config --global user.email my_email@domain.com**
 
-git config --global -e
+**git config --global -e**
 
-git config user.name "johndoe" #Sets it for your local project folder.
+**git config user.name "johndoe"** #Sets it for your local project folder.
 
-git config user.email my_email@domain.com #Sets it for your local project folder.
+**git config user.email my_email@domain.com** #Sets it for your local project folder.
 
-git config -e 
+**git config -e** 
 
-git config -l
+**git config -l**
 
 ## Branch commands
 
