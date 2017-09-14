@@ -16,33 +16,33 @@
 
 ## Branch commands
 
-git branch #Shows all the local branches
+**git branch** #Shows all the local branches
 
-git branch -r  #Shows all the remote branches
+**git branch -r**  #Shows all the remote branches
 
-git branch -a  #Shows all the branches
+**git branch -a**  #Shows all the branches
 
-git branch -m newname #Rename the branch
+**git branch -m newname** #Rename the branch
 
-git branch --set-upstream-to=origin/branch new_branch #Sets up tracking for new_branch with remote origin/branch 
+**git branch --set-upstream-to=origin/branch new_branch** #Sets up tracking for new_branch with remote origin/branch 
 
 ## Checkout commands
 
-git checkout -b dev_new # Creates a new branch and switches to it
+**git checkout -b dev_new** # Creates a new branch and switches to it
 
 ## Remote commands
 
-git remote rename origin new_origin
+**git remote rename origin new_origin**
 
-git remote add upstream url
+**git remote add upstream url**
 
 ## Reset commands
 
-git reset --hard origin/master #This resets your local master in sync with remote branch origin/master 
+**git reset --hard origin/master** #This resets your local master in sync with remote branch origin/master 
 
 ## Other Frequently Git Used Commands
 
-git pull remote branch #Fetches and merge commits from that remote branch.
+**git pull remote branch** #Fetches and merge commits from that remote branch.
 
 **git clone -b develop git@github.com:ankit-jha/commands.git** #Clone a specific branch
 
