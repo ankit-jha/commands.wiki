@@ -38,7 +38,9 @@
 
 ## Reset commands
 
-**git reset --hard origin/master** #This resets your local master in sync with remote branch origin/master 
+**git reset --hard origin/master** #This resets your local master in sync with remote branch origin/master
+
+**git reset filename** #This unstages the file added to index 
 
 ## Other Frequently Git Used Commands
 
