@@ -31,6 +31,8 @@ vi commands
 
     G # Go to Last line
 
+    A # Move to the end of the line and switch to editing mode (Append)
+
     gg # First Line
 
     123G # Go To Line
@@ -44,8 +46,6 @@ vi commands
     0 moves to the start of the line.
 
     g$ goes to the end of the screen line (when a buffer line is wrapped across multiple screen lines)
-
-    A to move to the end of the line and switch to editing mode (Append)
 
     q: To access command history
 
