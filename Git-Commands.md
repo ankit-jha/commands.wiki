@@ -42,6 +42,24 @@
 
 **git reset filename** #This unstages the file added to index 
 
+## Log commands
+
+**git log --follow filename** #Shows commit only for that specific file
+
+**git log -5** #Shows last 5 commits
+
+## Cherry Pick commands
+
+**git cherry-pick dev** #Apply the change introduced by the last commit of the dev branch and create a new commit with this change.
+
+**git cherry-pick -n dev~1** #Apply the change introduced by the second last commit of the dev branch and index them but don't commit.
+
+## Stash commands
+
+**git stash** #Saves unfinished changes of working directory both modified tracked files and staged changes on a stack.
+
+**git stash apply** #Apply the unfinished working directory changes 
+
 ## Other Frequently Git Used Commands
 
 **git pull remote branch** #Fetches and merge commits from that remote branch.
@@ -50,14 +68,8 @@
 
 **git add --patch** #Displays changes to be indexed(staged) in form chunks. Makes indexing process easy.
 
-**git log --follow filename** #Shows commit only for that specific file
-
-**git log -5** #Shows last 5 commits
-
 **git push -u origin dev_new**  #The first time that you push dev_new branch it sets up the association between your branch and the one at origin.
 
 **git --no-ff** #The --no-ff flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a feature branch and groups together all commits that together added the feature
 
-**git cherry-pick dev** #Apply the change introduced by the last commit of the dev branch and create a new commit with this change.
 
-**git cherry-pick -n dev~1** #Apply the change introduced by the second last commit of the dev branch and index them but don't commit.
