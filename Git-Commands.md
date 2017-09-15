@@ -54,6 +54,11 @@
 
 **git cherry-pick -n dev~1** #Apply the change introduced by the second last commit of the dev branch and index them but don't commit.
 
+**git cherry-pick ebe6942..905e279 dev** #Apply commits from ebe6942 to 905e279 where ebe6942 is not included.
+
+**git cherry-pick ebe6942^ dev** #Apply commits from ebe6942 to last commit of the dev branch.
+
+
 ## Stash commands
 
 **git stash** #Saves unfinished changes of working directory both modified tracked files and staged changes on a stack.
