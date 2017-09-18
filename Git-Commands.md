@@ -48,6 +48,12 @@
 
 **git log -5** #Shows last 5 commits
 
+## Clean commands
+
+**git clean -f** #Removes untracked files from the directory
+
+**git clean -n** #Shows list of untracked files that will be removed
+
 ## Cherry Pick commands
 
 **git cherry-pick dev** #Apply the change introduced by the last commit of the dev branch and create a new commit with this change.
