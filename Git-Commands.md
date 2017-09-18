@@ -44,7 +44,7 @@
 
 ## Log commands
 
-**git log --follow filename** #Shows commit only for that specific file
+**git log --follow filename** #Shows commits only for that specific file
 
 **git log -5** #Shows last 5 commits
 
