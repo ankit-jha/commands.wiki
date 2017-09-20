@@ -86,3 +86,5 @@
 **git merge dev** #Merges the dev into current branch
 
 **git merge --abort** #Abort the merge after 'git merge'
+
+**git revert e459bce** #Revert back particular commit
