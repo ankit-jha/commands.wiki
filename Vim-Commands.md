@@ -1,6 +1,6 @@
 # Vi Commands
 
-vimrc settings
+## vimrc settings
     
     :set number  "Display line number
 
@@ -27,7 +27,7 @@ vimrc settings
     
     :set incsearch "Search as you type
 
-vi commands
+## vi commands
 
     G # Go to Last line
 
@@ -60,6 +60,8 @@ vi commands
     :cal cursor(1,25) #Moves the cursor to given row and column
     
     :%d  #Delete All lines
+    
+    :%j  #Join all the lines  
 
     where
 
