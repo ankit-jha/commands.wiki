@@ -48,6 +48,8 @@
 
 **git log -5** #Shows last 5 commits
 
+**git log -author="developer name"** #Shows commits from a particular developer
+
 ## Clean commands
 
 **git clean -f** #Removes untracked files from the directory
