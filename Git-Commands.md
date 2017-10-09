@@ -48,7 +48,9 @@
 
 **git log -5** #Shows last 5 commits
 
-**git log -author="developer name"** #Shows commits from a particular developer
+**git log --author="developer name"** #Shows commits from a particular developer
+
+**git log --since="2 days ago"** #Shows commits from last two days
 
 ## Clean commands
 
