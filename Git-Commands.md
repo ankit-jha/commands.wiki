@@ -91,4 +91,4 @@
 
 **git merge --abort** #Abort the merge after 'git merge'
 
-**git revert e459bce** #Revert back particular commit
+**git revert e459bce** #Revert back particular commit and also create a new commit
