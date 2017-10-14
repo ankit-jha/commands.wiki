@@ -14,6 +14,12 @@
 
 **git config -l**
 
+**git config merge.tool vimdiff** #Sets git as the default merge tool
+
+**git config merge.conflictstyle diff3** #Display a common ancestor while merging
+
+**git config mergetool.prompt false** #Disables the prompt to open the vimdiff
+
 ## Branch commands
 
 **git branch** #Shows all the local branches
