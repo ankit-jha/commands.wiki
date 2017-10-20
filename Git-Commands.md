@@ -77,7 +77,7 @@
 
 ## Stash commands
 
-**git stash** #Saves unfinished changes of working directory both modified tracked files and staged changes on a stack.
+**git stash** #Saves unfinished changes of working directory both modified tracked files and staged changes on a stack but not untracked files.
 
 **git stash apply** #Apply the unfinished working directory changes 
 
