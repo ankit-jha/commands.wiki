@@ -98,3 +98,5 @@
 **git merge --abort** #Abort the merge after 'git merge'
 
 **git revert e459bce** #Revert back particular commit and also create a new commit
+
+**git remote prune origin** #Prune local tracking branches that do not exist on remote anymore. You can add flag --dry-run to verify the results before actual run.
