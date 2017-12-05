@@ -85,6 +85,11 @@
 
 **git pull remote branch** #Fetches and merge commits from that remote branch.
 
+**git pull -s recursive -X theirs <remoterepo or other repo>**  #Or, simply, for the default repository:git pull -X theirs
+#This resolves git merge conflicts in favor of their(remoterepo) changes by overriding them during a pull
+
+**git checkout --theirs path/to/file** #Resolving git conflict in favor of their changes after git merge
+
 **git clone -b develop git@github.com:ankit-jha/commands.git** #Clone a specific branch
 
 **git add --patch** #Displays changes to be indexed(staged) in form chunks. Makes indexing process easy.
