@@ -105,3 +105,25 @@
 **git revert e459bce** #Revert back particular commit and also create a new commit
 
 **git remote prune origin** #Prune local tracking branches that do not exist on remote anymore. You can add flag --dry-run to verify the results before actual run.
+
+**git diff --color --name-only --diff-filter=M dev** #Shows names of only changed files between local and dev branch
+
+
+    --diff-filter=[ACDMRTUXB*]
+
+    Select only files that are
+
+        A Added
+        C Copied
+        D Deleted
+        M Modified
+        R Renamed
+        T have their type (mode) changed
+        U Unmerged
+        X Unknown
+        B have had their pairing Broken
+        * All-or-none
+
+    Any combination of the filter characters may be used.
+
+    When * (All-or-none) is added to the combination, all paths are selected if there is any file that matches other criteria in the comparison; if there is no file that matches other criteria, nothing is selected.
