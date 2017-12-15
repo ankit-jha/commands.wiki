@@ -58,6 +58,8 @@
 
 **git log --since="2 days ago"** #Shows commits from last two days
 
+**git log --grep="JRA-224:"** #Searches the commit message
+
 ## Clean commands
 
 **git clean -f** #Removes untracked files from the directory
