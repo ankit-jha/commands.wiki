@@ -38,9 +38,9 @@
 
 ## Rebase commands
 
-#Squashing Commits
+# Squashing Commits
 
-git rebase -i HEAD~4 #Squashes last 4 commits together. Choose option squash in the interactive editor and after that 
+**git rebase -i HEAD~4** #Squashes last 4 commits together. Choose option squash in the interactive editor and after that 
 customize the commit message
 
 ## Remote commands
