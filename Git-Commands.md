@@ -36,6 +36,10 @@
 
 **git checkout -b dev_new** # Creates a new branch and switches to it
 
+**git checkout --theirs path/to/file** #Resolving git conflict in favor of their changes after running git merge
+
+**git checkout --ours path/to/file** #Resolving git conflict in favor of our changes after running git merge
+
 ## Rebase commands
 
 ### Squashing Commits
@@ -96,8 +100,6 @@ customize the commit message
 
 **git pull -s recursive -X theirs <remoterepo or other repo>**  #Or, simply, for the default repository:git pull -X theirs
 #This resolves git merge conflicts in favor of their(remoterepo) changes by overriding them during a pull
-
-**git checkout --theirs path/to/file** #Resolving git conflict in favor of their changes after git merge
 
 **git clone -b develop git@github.com:ankit-jha/commands.git** #Clone a specific branch
 
