@@ -61,6 +61,8 @@ customize the commit message
 
 **git apply -- some-modifications.patch** #Applies the patch as unstaged changes.
 
+**git am some-modifications.patch** #Applies the patch as committed changes.
+
 ### Revert Patch
 
 **git apply -R <patch>**
