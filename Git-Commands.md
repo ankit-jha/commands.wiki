@@ -47,6 +47,24 @@
 **git rebase -i HEAD~4** #Squashes last 4 commits together. Choose option squash in the interactive editor and after that 
 customize the commit message
 
+## Patch commands
+
+### Create Patch
+
+**git diff --patch > some-modifications.patch** #Generates a patch file 
+
+**git show --patch HEAD^ > some-modifications.patch** #Generates a patch for just the HEAD commit
+
+**git show --patch HEAD~3 > some-modifications.patch** #Generates a patch for the previous 3 commits from HEAD
+
+### Apply Patch
+
+**git apply -- some-modifications.patch**
+
+### Revert Patch
+
+**git apply -R <patch>**
+
 ## Remote commands
 
 **git remote rename origin new_origin**
