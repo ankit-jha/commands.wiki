@@ -59,7 +59,7 @@ customize the commit message
 
 ### Apply Patch
 
-**git apply -- some-modifications.patch**
+**git apply -- some-modifications.patch** #Applies the patch as unstaged changes.
 
 ### Revert Patch
 
