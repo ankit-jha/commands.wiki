@@ -65,7 +65,7 @@ customize the commit message
 
 ### Revert Patch
 
-**git apply -R <patch>**
+**git apply -R some-modifications.patch** #Reverts back unstaged patch changes
 
 ## Remote commands
 
