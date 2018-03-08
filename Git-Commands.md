@@ -36,6 +36,8 @@
 
 **git checkout -b dev_new** # Creates a new branch and switches to it
 
+**git checkout e459bce path/to/file** #Check out file from a particular commit
+
 **git checkout --theirs path/to/file** #Resolving git conflict in favor of their changes after running git merge
 
 **git checkout --ours path/to/file** #Resolving git conflict in favor of our changes after running git merge
