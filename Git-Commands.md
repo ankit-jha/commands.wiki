@@ -36,7 +36,7 @@
 
 **git checkout -b dev_new** # Creates a new branch and switches to it
 
-**git checkout e459bce path/to/file** #Check out file from a particular commit
+**git checkout e459bce path/to/file** #Check out specific file from a commit
 
 **git checkout --theirs path/to/file** #Resolving git conflict in favor of their changes after running git merge
 
@@ -99,6 +99,8 @@ customize the commit message
 
 **git clean -n** #Shows list of untracked files that will be removed
 
+**git clean -d** #Removes untracked directory
+
 ## Cherry Pick commands
 
 **git cherry-pick dev** #Apply the change introduced by the last commit of the dev branch and create a new commit with this change.
@@ -114,7 +116,13 @@ customize the commit message
 
 **git stash** #Saves unfinished changes of working directory both modified tracked files and staged changes on a stack but not untracked files.
 
-**git stash apply** #Apply the unfinished working directory changes 
+**git stash -u** #Saves unfinished changes of working directory including untracked files.
+
+**git stash save workStash** #Saves the stash with name workStash.
+
+**git stash apply** #Apply the most recent stashed changes
+
+**git stash pop** #Apply the most recent stashed changes and also drop the stash
 
 ## Other Frequently Git Used Commands
 
