@@ -126,6 +126,8 @@ customize the commit message
 
 ## Other Frequently Git Used Commands
 
+**git commit --amend** #Amend the most recent commit message
+
 **git pull remote branch** #Fetches and merge commits from that remote branch.
 
 **git pull -s recursive -X theirs <remoterepo or other repo>**  #Or, simply, for the default repository:git pull -X theirs
