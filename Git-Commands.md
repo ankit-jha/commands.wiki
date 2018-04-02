@@ -35,6 +35,7 @@
 **git branch -D dev1** #Forcefully deletes dev1 branch
 
 **git push origin --delete dev1** #Deletes remote origin/dev1 branch
+
 **git branch --set-upstream-to=origin/branch new_branch** #Sets up tracking for new_branch with remote origin/branch 
 
 ## Checkout commands
