@@ -36,6 +36,8 @@
 
 **git push origin --delete dev1** #Deletes remote origin/dev1 branch
 
+**git fetch --all --prune** #Prunes all the obsolete remote tracking branches on local
+
 **git branch --set-upstream-to=origin/branch new_branch** #Sets up tracking for new_branch with remote origin/branch 
 
 ## Checkout commands
