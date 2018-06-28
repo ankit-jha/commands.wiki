@@ -119,6 +119,8 @@ customize the commit message
 
 **git cherry-pick ebe6942^ dev** #Apply commits from ebe6942 to last commit of the dev branch.
 
+**git cherry-pick -n ebe6942** #Add commits from ebe6942 to stage of the dev branch.
+
 
 ## Stash commands
 
