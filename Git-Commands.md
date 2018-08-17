@@ -159,6 +159,8 @@ customize the commit message
 
 **git revert e459bce** #Revert back particular commit and also create a new commit
 
+**git revert --no-commit e459bce** #Revert back particular commit but doesn't create a new commit
+
 **git remote prune origin** #Prune local tracking branches that do not exist on remote anymore. You can add flag --dry-run to verify the results before actual run.
 
 **git diff --color --name-only --diff-filter=M dev** #Shows names of only changed files between local and dev branch
