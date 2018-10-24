@@ -11,3 +11,5 @@
 **scp file1.txt file2.sh username@ip.of.server.copyto:~/pathtoupload**  #Copy from local to server
 
 **scp username@ip.of.server.copyfrom:"file1.log file2.log" "~/yourpathtocopy"** #Copy server to local:
+
+**nc -zv 192.168.1.15 22** #Check if the port 22 is open on machine 192.168.1.15
