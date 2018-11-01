@@ -126,6 +126,17 @@ Search from line 8 to 10 file and replace all occurences
     
     :global/pattern/print
 
+#Copy & The Paste Line Below
+
+    yy p
+
+Explanation:
+
+    yy
+        Yank (Copy) the line
+    p
+        Paste the line below
+
 #Copy To Clipboard
 
 You should yank the text to the * or + registers:
