@@ -15,3 +15,5 @@
 **nc -zv 192.168.1.15 22** #Check if the port 22 is open on machine 192.168.1.15
 
 **curl -o /path/to/local/file http://url.com** #Save a file to local system from web
+
+**import sys; sys.ps1 = '\033[01;33m>>>\033[00m'** #Colors the python prompt
