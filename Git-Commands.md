@@ -20,6 +20,12 @@
 
 **git config mergetool.prompt false** #Disables the prompt to open the vimdiff
 
+## Tag commands
+
+**git tag -a v0.1 -m "demo"** #Tags the current branch with version number 0.1 and description "demo"
+
+**git push origin v0.1** #Push the tag to remote
+
 ## Branch commands
 
 **git branch** #Shows all the local branches
