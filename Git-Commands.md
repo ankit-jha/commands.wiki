@@ -48,6 +48,8 @@
 
 ## Checkout commands
 
+**git checkout dev** # Switches to dev branch
+
 **git checkout -b dev_new** # Creates a new branch and switches to it
 
 **git checkout e459bce path/to/file** #Check out specific file from a commit
