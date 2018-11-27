@@ -4,8 +4,8 @@
 
 **ls directory/*.txt | wc -l**  #List the number of files with extension txt in the directory 
 
-**ls -R | grep ":$" | sed -e 's/:$//' -e 's/[^-][^\/]*\//--/g' -e 's/^/   /' -e 's/-/|/'** #List folders in form of a tree
-
+**ls -R | grep ":$" | sed -e 's/:$//' -e 's/[^-][^\\/]*\\//--/g' -e 's/^/   /' -e 's/-/|/'** #List folders in form of a tree
+  
 **fuser 8081/tcp** #Shows all processes at the 8081 port.
 
 **fuser -k 8081/tcp**  #Kills all processes at the 8081 port.
