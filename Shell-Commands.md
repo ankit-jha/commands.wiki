@@ -19,3 +19,7 @@
 **curl -o /path/to/local/file http://url.com** #Save a file to local system from web
 
 **import sys; sys.ps1 = '\033[01;33m>>>\033[00m'** #Colors the python prompt
+
+**echo "Hello!" >> file.txt** #Append Hello! to file.txt
+
+**echo "Hello!" > file.txt** #Overwrite Hello! to file.txt
