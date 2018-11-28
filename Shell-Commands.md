@@ -23,3 +23,5 @@
 **echo "Hello!" >> file.txt** #Append Hello! to file.txt
 
 **echo "Hello!" > file.txt** #Overwrite Hello! to file.txt
+
+**wc -l file.txt** #Count the number of lines in file.txt (wc - Word Counter Unix Utility)
