@@ -1,5 +1,7 @@
 **find -name "filename"**  #Find a file
 
+**grep 'word' file.txt** #Find occurrences word in file.txt
+
 **ls directory | wc -l**  #List the number of files in a directory 
 
 **ls directory/*.txt | wc -l**  #List the number of files with extension txt in the directory 
