@@ -10,6 +10,8 @@
 
 **ctrl+b o** #Cycle through panes
 
+**ctrl+b :resize-pane -D 2** #Resize panes
+
 **tmux kill-server** #Kill tmux server, along with all sessions
 
 
