@@ -12,7 +12,13 @@
 
 **ctrl+b o** #Cycle through panes
 
-**ctrl+b :resize-pane -D 2** #Resize panes
+**ctrl+b :resize-pane -D 2** #Resize panes down by 2 cells
+
+**ctrl+b :resize-pane -U 2** #Resize panes up by 2 cells
+
+**ctrl+b :resize-pane -L 2** #Resize panes left by 2 cells
+
+**ctrl+b :resize-pane -R 2** #Resize panes right by 2 cells
 
 **tmux kill-server** #Kill tmux server, along with all sessions
 
