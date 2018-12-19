@@ -20,6 +20,8 @@
 
 **ctrl+b :resize-pane -R 2** #Resize panes right by 2 cells
 
+**ctrl+b :resize-pane -Z** #Toggles between zoomed (maximized window) and unzoomed (restored layout window)
+
 **tmux kill-server** #Kill tmux server, along with all sessions
 
 
