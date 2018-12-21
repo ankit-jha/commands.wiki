@@ -1,6 +1,6 @@
 **tmux new**   # Create a new session
 
-**tmux new -L dev**   # Create a new session with name dev
+**tmux new-session -s dev**   # Create a new session with name dev
  
 **ctrl+b %**  # Split panes vertically
 
