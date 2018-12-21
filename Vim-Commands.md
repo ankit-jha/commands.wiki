@@ -137,6 +137,23 @@ Explanation:
     p
         Paste the line below
 
+#Open multiple files from command line
+
+    vim -o a b c Starts vim with several files in a splitted window
+
+    vim -O a b c Starts vim with several files in a horizontal window
+
+    vim -p a b c Starts vim with several files in a tabs
+
+Explanation:
+
+    yy
+        Yank (Copy) the line
+    p
+        Paste the line below
+
+
+
 #Copy To Clipboard
 
 You should yank the text to the * or + registers:
