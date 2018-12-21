@@ -126,9 +126,9 @@ Search from line 8 to 10 file and replace all occurences
     
     :global/pattern/print
 
-#Copy & The Paste Line Below
+#Copy & The Paste Line Below or Above The Cursor
 
-    yy p
+    yy p/P
 
 Explanation:
 
@@ -136,6 +136,8 @@ Explanation:
         Yank (Copy) the line
     p
         Paste the line below
+    P
+        Paste the line above
 
 #Open multiple files from command line
 
@@ -145,13 +147,18 @@ Explanation:
 
     vim -p a b c Starts vim with several files in a tabs
 
+#Copy & The Paste Multiple Lines Below/Above The Cursor
+
+    Shift + v + J/K + p/P
+
 Explanation:
 
-    yy
-        Yank (Copy) the line
-    p
-        Paste the line below
-
+    Shift + v
+        Enter Visual Line Mode
+    J/K
+        Select line by moving up (J) or down (K)
+    p/P
+        Paste the lines below (p) or above (P) the cursor
 
 
 #Copy To Clipboard
