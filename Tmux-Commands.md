@@ -24,6 +24,8 @@
 
 **tmux kill-server** #Kill tmux server, along with all sessions
 
+https://tmuxcheatsheet.com/
+
 
 
 
