@@ -110,11 +110,8 @@
 #Search and Replace:
 
     :[range]s/search/replace/
-e.g.
-
-Search entire file and replace all occurences
-    
-    :%s/search/replace/g
+    e.g.
+    :%s/search/replace/g #Search entire file and replace all occurences
 
 Search from line 8 to 10 file and replace all occurences
 
@@ -176,11 +173,9 @@ Explanation:
     G
         go the end of the file
 
-Use:
+Use below command to yank all lines.
 
     :%y+
-
-to yank all lines.
 
 Explanation:
 
@@ -230,9 +225,21 @@ Turn off diff
     
     :Explore 
 
-#Remote editing of files
+## Remote editing of files
 
+###  Opening file outside the vim editor
+    $vim scp://user@server.com/filepath
+    e.g. $vim scp://jarvis@remote-server.com//tmp/message.txt
+
+###  Opening file inside the vim editor
     :e scp://username@host.com/path/to/file
+    e.g. scp://jarvis@remote-server.com//tmp/message.txt
+    :Nread scp://jarvis@localhost//tmp/message.txt # Using net read
+    
+###  Saving the file
+    :set bt=acwrite # Setting buffer type to write
+    :w # Save the file
+    :Nwrite scp://jarvis@localhost//tmp/message.txt # Using net write    
     
 #Diff and Merging
 
