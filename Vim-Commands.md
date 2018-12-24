@@ -144,6 +144,10 @@ Explanation:
 
     vim -p a b c Starts vim with several files in a tabs
 
+#Open multiple files from vim
+
+    :args file1 file2 file3 |tab sall [Details](https://stackoverflow.com/questions/14755555/vim-tabe-multiple-files)
+
 #Copy & The Paste Multiple Lines Below/Above The Cursor
 
     Shift + v + J/K + p/P
