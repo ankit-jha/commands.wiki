@@ -29,14 +29,14 @@
 
 ## vi commands
 
+    gg # First Line
+    
     G # Go to Last line
+
+    123G # Go To Line
 
     A # Move to the end of the line and switch to editing mode (Append)
 
-    gg # First Line
-
-    123G # Go To Line
-    
     H #Top of the screen
     
     L #Bottom of the screen
