@@ -35,17 +35,25 @@
 
     123G # Go To Line
 
-    A # Move to the end of the line and switch to editing mode (Append)
-
-    H #Top of the screen
-    
-    L #Bottom of the screen
-
     $ moves to the last character on the line.
 
     0 moves to the start of the line.
 
+    O # Insert a blank line above the current line and switch to insert mode 
+
+    o # Insert a blank line below the current line and switch to insert mode 
+
+    A # Move to the end of the line and switch to editing mode (Append)
+
+    daw # Delete the word under the cursor
+
+    caw # Delete the word under the cursor and switch to insert mode
+
     g$ goes to the end of the screen line (when a buffer line is wrapped across multiple screen lines)
+
+    H #Top of the screen
+    
+    L #Bottom of the screen
 
     q: To access command history
 
