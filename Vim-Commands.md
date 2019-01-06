@@ -39,11 +39,13 @@
 
     0 moves to the start of the line.
 
-    O # Insert a blank line above the current line and switch to insert mode 
+    O # Open a new line above the current line and switch to insert mode 
 
-    o # Insert a blank line below the current line and switch to insert mode 
+    o # Open a new line below the current line and switch to insert mode 
 
-    A # Move to the end of the line and switch to editing mode (Append)
+    I # Move to the beginning of the line and switch to insert mode
+
+    A # Move to the end of the line and switch to insert mode
 
     daw # Delete the word under the cursor
 
