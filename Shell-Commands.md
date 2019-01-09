@@ -1,5 +1,9 @@
 **find -name "filename"**  #Find a file
 
+**su -u dev**  #Change to user dev
+
+**whoami**  #Check whose the user
+
 **grep 'word' file.txt** #Find occurrences word in file.txt
 
 **ls directory | wc -l**  #List the number of files in a directory 
