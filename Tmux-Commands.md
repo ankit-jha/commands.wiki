@@ -36,11 +36,14 @@ set -g history-limit 5000 # Set history limit
 
 **ctrl+b+[+[arrow-key]** # Copy Mode to scroll with arrow keys. Press q to quit scroll mode.
 
+**Ctrl+ b d or Ctrl+ b :detach** #Detach from a session
+
+**Ctrl+ a Ctrl+ d or Ctrl+ a :detach** #Detach from a screen
+
 **tmux kill-session -t dev** #Kill tmux dev session
 
 **tmux kill-server** #Kill tmux server, along with all sessions
 
 https://tmuxcheatsheet.com/
-
 
 
