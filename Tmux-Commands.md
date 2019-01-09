@@ -1,3 +1,11 @@
+## tmux.conf
+
+set -g mouse on # Mouse scrolling for tmux windows/panes
+
+set -g history-limit 5000 # Set history limit
+
+## tmux commands
+
 **tmux new**   # Create a new session
 
 **tmux ls** #List all sessions
@@ -26,12 +34,13 @@
 
 **ctrl+b :resize-pane -Z** #Toggles between zoomed (maximized window) and unzoomed (restored layout window)
 
+**ctrl+b+[+[arrow-key]** # Copy Mode to scroll with arrow keys. Press q to quit scroll mode.
+
 **tmux kill-session -t dev** #Kill tmux dev session
 
 **tmux kill-server** #Kill tmux server, along with all sessions
 
 https://tmuxcheatsheet.com/
-
 
 
 
