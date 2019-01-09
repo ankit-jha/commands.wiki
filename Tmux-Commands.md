@@ -6,6 +6,8 @@
  
 **ctrl+b %**  # Split panes vertically
 
+**ctrl+b "**  #Split panes horizontally 
+
 **ctrl+b x**  # Kill current pane
 
 **ctrl+b [arrow key]** # Move to another pane
