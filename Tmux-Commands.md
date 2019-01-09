@@ -26,10 +26,11 @@
 
 **ctrl+b :resize-pane -Z** #Toggles between zoomed (maximized window) and unzoomed (restored layout window)
 
+**tmux kill-session -t dev** #Kill tmux dev session
+
 **tmux kill-server** #Kill tmux server, along with all sessions
 
 https://tmuxcheatsheet.com/
-
 
 
 
