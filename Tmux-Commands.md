@@ -42,6 +42,8 @@ set -g history-limit 5000 # Set history limit
 
 **Ctrl+ a Ctrl+ d or Ctrl+ a :detach** #Detach from a screen
 
+**tmux display-message -p '#S'** #Show last visited session
+
 **tmux kill-session -t dev** #Kill tmux dev session
 
 **tmux kill-server** #Kill tmux server, along with all sessions
