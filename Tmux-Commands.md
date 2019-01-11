@@ -34,6 +34,8 @@ set -g history-limit 5000 # Set history limit
 
 **ctrl+b :resize-pane -Z** #Toggles between zoomed (maximized window) and unzoomed (restored layout window)
 
+**ctrl+b+$** #Rename the current running session
+
 **ctrl+b+[+[arrow-key]** # Copy Mode to scroll with arrow keys. Press q to quit scroll mode.
 
 **Ctrl+ b d or Ctrl+ b :detach** #Detach from a session
