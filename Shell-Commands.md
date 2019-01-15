@@ -33,3 +33,5 @@
 **wc -l file.txt** #Count the number of lines in file.txt (wc - Word Counter Unix Utility)
 
 **mkdir -p htg/{articles,images}** #Create directory htg and sub-directories articles,images
+
+**shuf -n 10 file.txt** #Sample and Display 10 lines from file.txt 
