@@ -35,3 +35,5 @@
 **mkdir -p htg/{articles,images}** #Create directory htg and sub-directories articles,images
 
 **shuf -n 10 file.txt** #Sample and Display 10 lines from file.txt 
+
+**cmp file1 file2** #Compare two files
