@@ -37,3 +37,5 @@
 **shuf -n 10 file.txt** #Sample and Display 10 lines from file.txt 
 
 **cmp file1 file2** #Compare two files
+
+**diff file1.txt file2.txt** #Shows difference between two files [(Usage)](https://www.computerhope.com/unix/udiff.htm)
