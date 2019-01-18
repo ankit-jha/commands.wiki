@@ -10,7 +10,11 @@ set -g history-limit 5000 # Set history limit
 
 **tmux ls** #List all sessions
 
-**tmux new-session -s dev**   # Create a new session with name dev
+**tmux new-session -s dev OR tmux new -s dev**   # Create a new session with name dev
+
+**tmux -t dev select-window -t 1** 
+
+**tmux attach-session -t dev OR tmux a -t dev** #Attached to an already existing tmux session named dev
  
 **ctrl+b %**  # Split panes vertically
 
@@ -49,5 +53,4 @@ set -g history-limit 5000 # Set history limit
 **tmux kill-server** #Kill tmux server, along with all sessions
 
 https://tmuxcheatsheet.com/
-
 
