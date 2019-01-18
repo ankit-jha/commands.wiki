@@ -15,7 +15,13 @@ set -g history-limit 5000 # Set history limit
 **tmux -t dev select-window -t 1** 
 
 **tmux attach-session -t dev OR tmux a -t dev** #Attached to an already existing tmux session named dev
- 
+
+**tmux display-message -p '#S'** #Show last visited session
+
+**tmux kill-session -t dev** #Kill tmux dev session
+
+**tmux kill-server** #Kill tmux server, along with all sessions
+
 **ctrl+b %**  # Split panes vertically
 
 **ctrl+b "**  #Split panes horizontally 
@@ -45,12 +51,6 @@ set -g history-limit 5000 # Set history limit
 **Ctrl+ b d or Ctrl+ b :detach** #Detach from a session
 
 **Ctrl+ a Ctrl+ d or Ctrl+ a :detach** #Detach from a screen
-
-**tmux display-message -p '#S'** #Show last visited session
-
-**tmux kill-session -t dev** #Kill tmux dev session
-
-**tmux kill-server** #Kill tmux server, along with all sessions
 
 https://tmuxcheatsheet.com/
 
