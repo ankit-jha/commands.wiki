@@ -48,10 +48,12 @@ set -g history-limit 5000 # Set history limit
 
 **ctrl+b+[+[arrow-key]** # Copy Mode to scroll with arrow keys. Press q to quit scroll mode.
 
-**Ctrl+ b d or Ctrl+ b :detach** #Detach from a session
+**ctrl+b d or ctrl+b :detach** #Detach from a session
 
-**Ctrl+ a Ctrl+ d or Ctrl+ a :detach** #Detach from a screen
+**ctrl+a ctrl+d or ctrl+a :detach** #Detach from a screen
 
-**Ctrl+ b :new-window** #Create a new window while being inside the session 
+**ctrl+b :new-window** #Create a new window while being inside the session
+
+**ctrl+b+l** #Switch to the last window 
 
 https://tmuxcheatsheet.com/
