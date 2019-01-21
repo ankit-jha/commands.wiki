@@ -52,5 +52,6 @@ set -g history-limit 5000 # Set history limit
 
 **Ctrl+ a Ctrl+ d or Ctrl+ a :detach** #Detach from a screen
 
-https://tmuxcheatsheet.com/
+**Ctrl+ b :new-window** #Create a new window while being inside the session 
 
+https://tmuxcheatsheet.com/
