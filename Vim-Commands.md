@@ -51,6 +51,16 @@
 
     caw # Delete the word under the cursor and switch to insert mode
 
+    yaw # Yank the word the cursor is currently in
+
+    2yaw  #Yank the word the cursor in currently in and the next (2 words total)
+
+    ya(  #Yank the matched parentheses containing the cursor
+    
+    yf.  #Yank from the cursor to the next .
+
+    y$  #Yank from the cursor to the end of the line
+
     g$ goes to the end of the screen line (when a buffer line is wrapped across multiple screen lines)
 
     H #Top of the screen
