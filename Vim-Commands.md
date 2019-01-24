@@ -76,6 +76,12 @@
     Ctrl + R # Redo
 
     Ctrl-W, Up Arrow # Move between split windows
+
+    Ctrl-U # Move up half a page
+
+    Ctrl-D # Move down half a page
+
+    zz # Move the page content to the center from the cursor location
     
     :cal cursor(1,25) #Moves the cursor to given row and column
     
