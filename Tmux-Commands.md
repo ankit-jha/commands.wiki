@@ -54,6 +54,8 @@ set -g history-limit 5000 # Set history limit
 
 **ctrl+b :new-window** #Create a new window while being inside the session
 
-**ctrl+b+l** #Switch to the last window 
+**ctrl+b+l** #Switch to the last window
+
+**ctrl+b+s** #Show all sessions
 
 https://tmuxcheatsheet.com/
