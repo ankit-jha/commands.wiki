@@ -1,3 +1,5 @@
+![Tmux Design](https://danielmiessler.com/images/tmuxnesting.png)
+
 ## tmux.conf
 
 set -g mouse on # Mouse scrolling for tmux windows/panes
