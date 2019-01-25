@@ -81,6 +81,9 @@
 
     Ctrl-D # Move down half a page
 
+    Ctrl-x + Ctrl-o # When in insert mode and have typed part of the word this will show variants for autocompletion.
+    Ctrl-p + Ctrl-n # To move up and down in auto completion variants
+
     zz # Move the page content to the center from the cursor location
     
     :cal cursor(1,25) #Moves the cursor to given row and column
