@@ -44,7 +44,7 @@ set -g history-limit 5000 # Set history limit
 
 **ctrl+b :resize-pane -R 2** #Resize panes right by 2 cells
 
-**ctrl+b :resize-pane -Z** #Toggles between zoomed (maximized window) and unzoomed (restored layout window)
+**ctrl+b :resize-pane -Z OR ctrl+b z** #Toggles between zoomed (maximized window) and unzoomed (restored layout window)
 
 **ctrl+b+$** #Rename the current running session
 
