@@ -2,9 +2,14 @@
 
 ## tmux.conf
 
+set is the alias of set-option
+set -g is used to set global options and -ga appends values to existing settings.
+
 set -g mouse on # Mouse scrolling for tmux windows/panes
 
 set -g history-limit 5000 # Set history limit
+
+setw is the alias of set-window-option
 
 ## tmux commands
 
