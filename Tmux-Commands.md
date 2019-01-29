@@ -66,4 +66,6 @@ set -g history-limit 5000 # Set history limit
 
 **ctrl+b+c** #Create a new window for the current session
 
+**ctrl+b+,** #Rename the current window
+
 https://tmuxcheatsheet.com/
