@@ -60,6 +60,8 @@ set -g history-limit 5000 # Set history limit
 
 **ctrl+b+s** #Show all sessions
 
+**ctrl+s** #In copy mode allows to search
+
 **ctrl+b+w** #Show all windows for the current session
 
 **ctrl+b+c** #Create a new window for the current session
