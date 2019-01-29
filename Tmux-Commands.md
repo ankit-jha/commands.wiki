@@ -3,6 +3,7 @@
 ## tmux.conf
 
 set is the alias of set-option
+
 set -g is used to set global options and -ga appends values to existing settings.
 
 set -g mouse on # Mouse scrolling for tmux windows/panes
