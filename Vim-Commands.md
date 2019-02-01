@@ -47,7 +47,9 @@
 
     A # Move to the end of the line and switch to insert mode
 
-    daw # Delete the word under the cursor
+    diw # (Delete Inside The Word) Delete the word at the cursor but preserve the space around it.
+
+    daw # (Delete Around The Word) Delete the word at the cursor and also the spaces around it.
 
     caw # Delete the word under the cursor and switch to insert mode
 
