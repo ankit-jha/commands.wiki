@@ -1,5 +1,7 @@
 # Vi Commands
 
+[Vim_cheatsheet](https://wincent.com/wiki/Vim_cheatsheet)
+
 ## vimrc settings
     
     :set number  "Display line number
