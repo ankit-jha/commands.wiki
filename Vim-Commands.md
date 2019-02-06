@@ -77,13 +77,17 @@
 
     u # Undo
 
-    Ctrl + R # Redo
+    Ctrl-r # Redo
 
-    Ctrl-W, Up Arrow # Move between split windows
+    Ctrl-w, Up Arrow # Move between split windows
 
-    Ctrl-U # Move up half a page
+    Ctrl-b # Move up a page
 
-    Ctrl-D # Move down half a page
+    Ctrl-u # Move up half a page
+
+    Ctrl-f # Move down a page
+
+    Ctrl-d # Move down half a page
 
     Ctrl-x + Ctrl-o # When in insert mode and have typed part of the word this will show variants for autocompletion.
     Ctrl-p + Ctrl-n # To move up and down in auto completion variants
