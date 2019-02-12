@@ -160,6 +160,19 @@ Search from line 8 to 10 file and replace all occurences
     
     :global/pattern/print
 
+#Delete All Empty Lines
+    
+    :g/^$/d 
+
+Explanation:
+
+    g
+        search globally
+    ^$
+        regex pattern for empty lines
+    d
+        delete the line
+
 #Copy & The Paste Line Below or Above The Cursor
 
     yy p/P
