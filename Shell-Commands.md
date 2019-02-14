@@ -42,14 +42,11 @@
 
 **echo "245MB" | rev | cut -c 3- | rev** #rev command used to remove last two characters
 
-`$ cat <<EOF > print.sh`
-
-`#!/bin/bash`
-
-`echo \$PWD`
-
-`echo $PWD`
-
-`EOF `
+```
+$ cat <<EOF > print.sh 
+#!/bin/bash
+echo $PWD
+EOF
+```
 
 [https://stackoverflow.com/questions/2500436/how-does-cat-eof-work-in-bash](https://stackoverflow.com/questions/2500436/how-does-cat-eof-work-in-bash)
