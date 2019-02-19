@@ -127,6 +127,10 @@
     <Ctrl>*
     In Windows, + and * are equivalent. In unix there is a subtle difference between + and *
 
+#Reload vimrc
+
+    :so ~/.vimrc
+
 #For basic searching:
 
     /pattern       - search forward for pattern
