@@ -129,7 +129,7 @@
 
 #Reload vimrc
 
-    :so ~/.vimrc
+    :source ~/.vimrc
 
 #For basic searching:
 
@@ -163,10 +163,12 @@ Search from line 8 to 10 file and replace all occurences
     :g/pattern/p
     
     :global/pattern/print
-
-#Delete All Empty Lines
+   
+    :g/^$/d #Delete All Empty Lines
     
-    :g/^$/d 
+    :8,$d  #Delete lines from line number 8 to last
+
+    :.,$d  #Delete lines from current cursor to last
 
 Explanation:
 
