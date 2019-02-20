@@ -53,6 +53,14 @@
 
     daw # (Delete Around The Word) Delete the word at the cursor and also the spaces around it.
 
+    dtX # (Delete Till The Character) Delete forward up to character 'X'.
+
+    dfX # (Delete Till The Character) Delete forward up to and including character 'X'.
+
+    dTX # (Delete Till The Character) Delete backward up to character 'X'.
+
+    dFX # (Delete Till The Character) Delete backward up to and including character 'X'.
+
     caw # Delete the word under the cursor and switch to insert mode
 
     yaw # Yank the word the cursor is currently in
