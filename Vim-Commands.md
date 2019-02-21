@@ -51,7 +51,7 @@
 
     diw # (Delete Inside The Word) Delete the word at the cursor but preserve the space around it.
 
-    daw # (Delete Around The Word) Delete the word at the cursor and also the spaces around it.
+    daw # (Delete A The Word) Delete the word at the cursor and also the spaces around it.
 
     dtX # (Delete Till The Character) Delete forward up to character 'X'.
 
@@ -61,13 +61,13 @@
 
     dFX # (Delete Till The Character) Delete backward up to and including character 'X'.
 
-    caw # Delete the word under the cursor and switch to insert mode
+    caw # Delete a word the cursor is currently on and switch to insert mode
 
-    yaw # Yank the word the cursor is currently in
+    yaw # Yank a word the cursor is currently on
 
-    2yaw  #Yank the word the cursor in currently in and the next (2 words total)
+    2yaw  #Yank a word the cursor in currently on and the next (2 words total)
 
-    ya(  #Yank the matched parentheses containing the cursor
+    ya(  #Yank a matched parentheses containing the cursor
     
     yf.  #Yank from the cursor to the next .
 
