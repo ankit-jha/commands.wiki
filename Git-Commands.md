@@ -142,7 +142,7 @@ customize the commit message
 
 **git stash pop** #Apply the most recent stashed changes and also drop the stash
 
-## Other Frequently Git Used Commands
+## Other Frequently Used Git Commands
 
 **git diff HEAD~1 com/src/file.text** #Diff between current and previous version of file.txt
 
