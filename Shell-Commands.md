@@ -40,6 +40,8 @@
 
 **diff file1.txt file2.txt** #Shows difference between two files [(Usage)](https://www.computerhope.com/unix/udiff.htm)
 
+**truncate -s 0 filename** #Empty contents of a file
+
 **echo "245MB" | rev | cut -c 3- | rev** #rev command used to remove last two characters
 
 ```
