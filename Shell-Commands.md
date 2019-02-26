@@ -52,3 +52,5 @@ EOF
 ```
 
 [https://stackoverflow.com/questions/2500436/how-does-cat-eof-work-in-bash](https://stackoverflow.com/questions/2500436/how-does-cat-eof-work-in-bash)
+
+**export PS1="\e[0;31m[\u@\h \W]\$ \e[m "** #Color the prompt red ([Details](https://www.cyberciti.biz/faq/bash-shell-change-the-color-of-my-shell-prompt-under-linux-or-unix/))
