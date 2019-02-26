@@ -64,6 +64,8 @@ setw is the alias of set-window-option
 
 **ctrl+b+l** #Switch to the last window
 
+**ctrl+b+2** #Switch to window number 2
+
 **ctrl+b+s** #Show all sessions
 
 **ctrl+s** #In copy mode allows to search
