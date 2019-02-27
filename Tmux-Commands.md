@@ -52,6 +52,8 @@ setw is the alias of set-window-option
 
 **ctrl+b :resize-pane -Z OR ctrl+b z** #Toggles between zoomed (maximized window) and unzoomed (restored layout window)
 
+**ctrl+b :join-pane -s 2 -t 1** #This will move the 2nd window as a pane to the 1st window.
+
 **ctrl+b+$** #Rename the current running session
 
 **ctrl+b+[+[arrow-key]** # Copy Mode to scroll with arrow keys. Press q to quit scroll mode.
@@ -59,6 +61,8 @@ setw is the alias of set-window-option
 **ctrl+b d or ctrl+b :detach** #Detach from a session
 
 **ctrl+a ctrl+d or ctrl+a :detach** #Detach from a screen
+
+## Windows
 
 **ctrl+b :new-window** #Create a new window while being inside the session
 
