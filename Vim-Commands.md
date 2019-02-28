@@ -155,6 +155,15 @@
 
     q/             - To access search history 
 
+#For basic searching in the current line:
+
+    fx       - search forward and move to character x
+
+    Fx       - search backward and move to character x
+
+    ;        - repeat forward search
+
+    ,        - repeat search in opposite direction
 
 #Search and Replace:
 
