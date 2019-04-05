@@ -58,3 +58,5 @@ EOF
 **stty -a** #Show screen size
 
 **stty rows 50 columns 132** #Set rows and columns in a remote terminal
+
+**Delete files on time basis**
