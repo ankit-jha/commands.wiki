@@ -59,4 +59,6 @@ EOF
 
 **stty rows 50 columns 132** #Set rows and columns in a remote terminal
 
+**ln -s TARGET LINK_NAME** #Creates symbolic link (-s stands for symbolic)
+
 **Delete files on time basis**
