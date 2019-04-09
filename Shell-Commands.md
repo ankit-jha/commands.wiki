@@ -61,4 +61,6 @@ EOF
 
 **ln -s TARGET LINK_NAME** #Creates symbolic link (-s stands for symbolic)
 
+**cp -R path_to_source path_to_destination/** #Copy all files in a directory to other
+
 **Delete files on time basis**
