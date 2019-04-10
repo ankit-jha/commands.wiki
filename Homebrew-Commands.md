@@ -4,8 +4,7 @@ ruby -e "$(curl -fsSL "https://raw.githubusercontent.com/Homebrew/install/master
 
 **brew install https://raw.githubusercontent.com/go-swagger/homebrew-go-swagger/812897ee019f4ce021183110e1d05d801ea194ee/go-swagger.rb** # Install specific version from raw version file
 
-**brew upgrade https://raw.githubusercontent.com/go-swagger/homebrew-go-swagger/812897ee019f4ce021183110e1d05d801ea194ee/go-swagger
-.rb** # Upgrade to a specific version from raw version file
+**brew upgrade https://raw.githubusercontent.com/go-swagger/homebrew-go-swagger/812897ee019f4ce021183110e1d05d801ea194ee/go-swagger.rb** # Upgrade to a specific version from raw version file
 
 brew cask  # Installs Cask if it's not there otherwise shows all commands
 
