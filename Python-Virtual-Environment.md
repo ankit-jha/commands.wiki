@@ -1,8 +1,13 @@
 export ML_PATH="$HOME/ml" 
+
 mkdir -p $ML_PATH
+
 python3 -m pip --version
+
 python3 -m pip install --user -U pip
+
 python3 -m pip install --user -U virtualenv
+
 cd $ML_PATH
 
 #Create virtual env
