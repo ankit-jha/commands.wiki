@@ -19,5 +19,8 @@ source env/bin/activate # on Linux or MacOSX
 #Install jupyter
 python3 -m pip install -U jupyter matplotlib numpy pandas scipy scikit-learn
 
+#Start local jupyter notebook
+jupyter notebook
+
 #Deactivate env
 deactivate
