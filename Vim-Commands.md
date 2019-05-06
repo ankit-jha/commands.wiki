@@ -223,7 +223,7 @@ Explanation:
 
 #Open files directly from a url via standard input to vim
 
-curl https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names | vi -
+    curl https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names | vi -
 
 #Copy & The Paste Multiple Lines Below/Above The Cursor
 
