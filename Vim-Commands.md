@@ -221,6 +221,10 @@ Explanation:
 
     :args file1 file2 file3 |tab sall [Details](https://stackoverflow.com/questions/14755555/vim-tabe-multiple-files)
 
+#Open files directly from a url via standard input to vim
+
+curl https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names | vi -
+
 #Copy & The Paste Multiple Lines Below/Above The Cursor
 
     Shift + v + J/K + p/P
