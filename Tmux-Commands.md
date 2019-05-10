@@ -84,6 +84,10 @@ setw is the alias of set-window-option
 
 **ctrl+b+&** #Kill the current window (and all the panes in it)
 
+## Panes
+
+**ctrl+b+ctrl+o** #Moves the panes in the current window in clockwise direction. In case of 2 panes it switches them.
+
 [Linux Copy Paste Setup](https://unix.stackexchange.com/q/67673/331866)
 
 https://tmuxcheatsheet.com/
