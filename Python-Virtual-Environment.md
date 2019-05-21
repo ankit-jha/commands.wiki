@@ -14,22 +14,12 @@ mkdir -p $ML_PATH
 
 cd $ML_PATH
 
-#Create virtual env
+**virtualenv env** #Create virtual env
 
-**virtualenv env**
+**source env/bin/activate** #Activate virtual env on Linux or MacOSX
 
-#Activate virtual env
+**python3 -m pip install -U jupyter matplotlib numpy pandas scipy scikit-learn** #Install jupyter and ds packages
 
-**source env/bin/activate** # on Linux or MacOSX
+**jupyter notebook [--port=8888]** #Start local jupyter notebook
 
-#Install jupyter
-
-**python3 -m pip install -U jupyter matplotlib numpy pandas scipy scikit-learn**
-
-#Start local jupyter notebook
-
-jupyter notebook
-
-#Deactivate env
-
-deactivate
+**deactivate**  #Deactivate env
