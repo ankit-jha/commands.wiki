@@ -10,6 +10,8 @@ brew cask  # Installs Cask if it's not there otherwise shows all commands
 
 brew cask install app-name
 
+brew cask reinstall -f https://raw.githubusercontent.com/homebrew/homebrew-cask/28143da5bb1559f734221b6ad6e3cb5b7ab0153f/Casks/virtualbox.rb # Reinstalls to a specific version from raw version file
+
 brew cask uninstall app-name
 
 brew cask search app-name
