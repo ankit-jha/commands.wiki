@@ -58,6 +58,9 @@
 
 **git checkout --ours path/to/file** #Resolving git conflict in favor of our changes after running git merge
 
+**git checkout -p dev path/to/file** #Merge specific file from dev branch. This will create a patch and apply them as per user permission in hunks. [Article](https://jasonrudolph.com/blog/2009/02/25/git-tip-how-to-merge-specific-files-from-another-branch/)
+
+
 ## Rebase commands
 
 ### Squashing Commits
