@@ -55,6 +55,7 @@ setw is the alias of set-window-option
 **ctrl+b :resize-pane -Z OR ctrl+b z** #Toggles between zoomed (maximized window) and unzoomed (restored layout window)
 
 **ctrl+b :join-pane -s 2 -t 1** #This will move the 2nd window as a pane to the 1st window.
+[Join Panes](https://superuser.com/questions/266567/tmux-how-can-i-link-a-window-as-split-window)
 
 **ctrl+b+$** #Rename the current running session
 
