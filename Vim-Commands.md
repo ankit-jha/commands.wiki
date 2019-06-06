@@ -139,11 +139,7 @@
 
     :source ~/.vimrc
 
-#For basic searching:
-
-    /pattern       - search forward for pattern
-
-    ?pattern       - search backward
+#For basic searching inside the vim window:
 
     n              - repeat forward search
 
@@ -151,7 +147,15 @@
 
     *              - search for word currently under cursor
 
-    Ctrl + R + +   -  Ctrl R plus register to copy and search
+#For basic searching after entering search mode by hitting /
+
+    /pattern       - search forward for pattern
+
+    ?pattern       - search backward
+
+    Ctrl + r + +   -  Ctrl R plus register to copy and search
+
+    Ctrl + r + Ctrl + w   -  Search the word under cursor
 
     q/             - To access search history 
 
