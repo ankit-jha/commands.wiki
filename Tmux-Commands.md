@@ -65,6 +65,8 @@ setw is the alias of set-window-option
 
 **ctrl+a ctrl+d or ctrl+a :detach** #Detach from a screen
 
+**ctrl+b+space** #Sets the default layout
+
 ## Windows
 
 **ctrl+b :new-window** #Create a new window while being inside the session
@@ -88,6 +90,9 @@ setw is the alias of set-window-option
 ## Panes
 
 **ctrl+b+ctrl+o** #Moves the panes in the current window in clockwise direction. In case of 2 panes it switches them.
+
+**ctrl+b+ctrl+{** #Swaps pane
+
 
 [Linux Copy Paste Setup](https://unix.stackexchange.com/q/67673/331866)
 
