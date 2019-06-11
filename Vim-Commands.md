@@ -139,6 +139,18 @@
 
     :source ~/.vimrc
 
+#Using Markers in the files
+
+    :ma            - mark current position with a
+
+    'a             - move to line with mark a
+
+    `a             - move to line and column with mark a
+
+    'a-z           - Use marker a-z to move in the same file
+ 
+    'A-Z           - Use marker A-Z to move in between files
+
 #For basic searching inside the vim window:
 
     n              - repeat forward search
