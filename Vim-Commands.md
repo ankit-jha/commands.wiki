@@ -141,11 +141,11 @@
 
 #Using Markers in the files
 
-    :ma            - mark current position with a
+    :ma            - Mark current position with a
 
-    'a             - move to line with mark a
+    'a             - Move to line with mark a
 
-    `a             - move to line and column with mark a
+    `a             - Move to line and column with mark a
 
     'a-z           - Use marker a-z to move in the same file
  
@@ -154,6 +154,10 @@
     `.             - Moves the cursor to the line and column where the last edit was made.
 
     '.             - Moves the cursor to the line where the last edit was made.
+
+    Ctrl-o         - Moves the cursor to the last jump.
+
+    Ctrl-i         - Moves the cursor to the previous jump.
 
 [Tips Markers](https://www.linux.com/news/vim-tips-moving-around-using-marks-and-jumps)
 
