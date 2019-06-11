@@ -151,6 +151,12 @@
  
     'A-Z           - Use marker A-Z to move in between files
 
+    `.             - Moves the cursor to the line and column where the last edit was made.
+
+    '.             - Moves the cursor to the line where the last edit was made.
+
+[Tips Markers](https://www.linux.com/news/vim-tips-moving-around-using-marks-and-jumps)
+
 #For basic searching inside the vim window:
 
     n              - repeat forward search
