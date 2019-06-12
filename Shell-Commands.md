@@ -63,4 +63,6 @@ EOF
 
 **cp -R path_to_source path_to_destination/** #Copy all files in a directory to other
 
+[Use of Parentheses In Shell](https://unix.stackexchange.com/questions/217877/single-parenthesis-in-bash-variable-assignment)
+
 **Delete files on time basis**
