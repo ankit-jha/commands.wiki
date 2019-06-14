@@ -169,6 +169,8 @@
 
     *              - search for word currently under cursor
 
+    \<node\>       - search exact word 'node'
+
 #For basic searching after entering search mode by hitting /
 
     /pattern       - search forward for pattern
