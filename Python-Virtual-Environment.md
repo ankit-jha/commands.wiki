@@ -34,3 +34,5 @@ Open R prompt
 
 **IRkernel::installspec()**
 [Installation](https://github.com/IRkernel/IRkernel#installation)
+
+How to add it to only one virtual environment. The above process adds it for the current user not current virtual environment ?
