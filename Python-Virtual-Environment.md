@@ -23,3 +23,14 @@ cd $ML_PATH
 **jupyter notebook [--port=8888]** #Start local jupyter notebook
 
 **deactivate**  #Deactivate env
+
+### Adding R kernel to virtual environment
+
+Activate the virtualenv before starting R (using source path/to/env/bin/activate)
+
+Open R prompt
+ 
+**install.packages('IRkernel')**
+
+**IRkernel::installspec()**
+[Installation](https://github.com/IRkernel/IRkernel#installation)
