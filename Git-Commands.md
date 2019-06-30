@@ -155,6 +155,8 @@ customize the commit message
 
 **git pull remote branch** #Fetches and merge commits from that remote branch.
 
+**git pull --rebase remote branch** #Fetches and rebase commits from that remote branch.
+
 **git pull -s recursive -X theirs <remoterepo or other repo>**  #Or, simply, for the default repository:git pull -X theirs
 #This resolves git merge conflicts in favor of their(remoterepo) changes by overriding them during a pull
 
