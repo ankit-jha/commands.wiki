@@ -253,6 +253,10 @@ Explanation:
 
     curl https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names | vi -
 
+#Open files directly from a url inside vim
+
+    :r !curl https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names
+
 #Copy & The Paste Multiple Lines Below/Above The Cursor
 
     Shift + v + J/K + p/P
