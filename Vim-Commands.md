@@ -257,6 +257,13 @@ Explanation:
 
     :r !curl https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names
 
+#Open files directly from the current directory
+
+    :Ex or :Explore 
+    :Sex (Split Horizontally and show files in the current directory) 
+    :Vex (Split Vertically and show files in the current directory) 
+    :Tex (Open a new tab and show files in the current directory) 
+
 #Copy & The Paste Multiple Lines Below/Above The Cursor
 
     Shift + v + J/K + p/P
