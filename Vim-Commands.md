@@ -61,6 +61,19 @@
 
     dFX # (Delete Till The Character) Delete backward up to and including character 'X'.
 
+    x   # Delete current character
+    
+    dw  # Delete current word
+    
+    dd  # Delete current line
+   
+    5dd # Delete five lines
+
+    d$  # Delete to end of line
+
+    d0  # Delete to beginning of line
+
+
     caw # Delete a word the cursor is currently on and switch to insert mode
 
     yaw # Yank a word the cursor is currently on
