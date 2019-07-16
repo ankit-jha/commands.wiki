@@ -65,4 +65,8 @@ EOF
 
 [Use of Parentheses In Shell](https://unix.stackexchange.com/questions/217877/single-parenthesis-in-bash-variable-assignment)
 
+**nohup python script.py &** #Run python scripts in background.
+
+ _nohup_ makes sure not to send hangup signals to background process. _&_ Runs the process in background 
+
 **Delete files on time basis**
