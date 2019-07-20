@@ -190,7 +190,7 @@
 
     ?pattern       - search backward
 
-    Ctrl + r + +   -  Ctrl R plus register to copy and search
+    Ctrl-r + "   -  Ctrl R plus register to paste from (default register is ")
 
     Ctrl + r + Ctrl + w   -  Search the word under cursor
 
