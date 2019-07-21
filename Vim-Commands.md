@@ -37,9 +37,13 @@
 
     123G # Go To Line
 
-    $ moves to the last character on the line.
-
     0 moves to the start of the line.
+
+    $ moves to the end of the line.
+
+    ^ moves to the first non-blank character of the line.
+
+    g_ moves to the last non-blank character of the line.
 
     O # Open a new line above the current line and switch to insert mode 
 
@@ -115,6 +119,9 @@
 
     zz # Move the page content to the center from the cursor location
     
+    :echo expand("%:p") or  :echo %:p   # Shows absolute path of the file
+    :echo expand("%:p:h")  " absolute path dirname
+
     :cal cursor(1,25) #Moves the cursor to given row and column
     
     :%d  #Delete All lines
