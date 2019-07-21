@@ -93,6 +93,9 @@ setw is the alias of set-window-option
 
 **ctrl+b+ctrl+{** #Swaps pane
 
+## Help
+
+**ctrl+b+?** #Show shortcuts
 
 [Linux Copy Paste Setup](https://unix.stackexchange.com/q/67673/331866)
 
