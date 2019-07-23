@@ -125,6 +125,8 @@
     :echo expand("%:p:h")  " absolute path dirname
 
     :cal cursor(1,25) #Moves the cursor to given row and column
+
+    :nohlsearch #Turns off the highlighting of searched terms
     
     :%d  #Delete All lines
     
@@ -404,8 +406,9 @@ Turn off diff
 
     ]c – Jump to the next difference
     [c – Jump to the previous difference
-    do – Copy the current difference’s text from the file on the right to the file on the left
-    dp – Copy the current difference’s text from the file on the left to the file on the right.
+    do – (diff obtain) bring changes from the other file to the current file
+    dp – (diff put) send changes from the current file to the other file
+    diffupdate - updates the current diff view
 
 Unix uses 0xA for a newline character. Windows uses a combination of two characters: 0xD 0xA. 0xD is the carriage return character. ^M happens to be the way vim displays 0xD.
 You c an remove all the ^M characters by running the following:
