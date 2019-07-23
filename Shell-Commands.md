@@ -65,6 +65,8 @@ EOF
 
 [Use of Parentheses In Shell](https://unix.stackexchange.com/questions/217877/single-parenthesis-in-bash-variable-assignment)
 
+**zip -vr folder.zip folder/ -x "*.DS_Store"** #Zip files on mac terminal. -x flags skips files during compression
+
 **nohup python script.py &** #Run python scripts in background.
 
  _nohup_ makes sure not to send hangup signals to background process. _&_ Runs the process in background 
