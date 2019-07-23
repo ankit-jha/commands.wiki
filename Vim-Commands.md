@@ -75,6 +75,8 @@
 
     d$  # Delete to end of line
 
+    C   # Delete to end of line and change to insert mode
+
     d0  # Delete to beginning of line
 
 
@@ -257,6 +259,19 @@ Explanation:
     P
         Paste the line above
 
+#Paste content from vim's registers in normal and visual mode
+
+    "x p/P
+
+Explanation:
+
+    "x
+        Get the content from register x
+    p
+        Paste the line below
+    P
+        Paste the line above
+
 #Open multiple files from command line
 
     vim -o a b c Starts vim with several files in a splitted window
@@ -342,6 +357,10 @@ Inserts text from a specified file into the current buffer
 You can also read in the output of shell applications
 
     :r ! ls -1 /home/user/directory
+
+#Manage split windows in vim  
+
+    Ctrl-w H/J/K/L will move the current window to the far left, bottom, top or right respectively like normal cursor navigation.
 
 #Diff between two files
 
