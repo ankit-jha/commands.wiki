@@ -10,7 +10,7 @@
 
 ## Setting Up Jupyter Server
 
-* Starting point Ubuntu m/c with python3 installed
+* starting with an Ubuntu m/c with python3 installed
 * sudo apt-get install python3-pip
 * apt-get install virtualenv
 * virtualenv --python=python3  env
