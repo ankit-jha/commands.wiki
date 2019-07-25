@@ -16,5 +16,5 @@
 * virtualenv --python=python3  env
 * python3 -m pip install -U jupyter matplotlib numpy pandas scipy scikit-learn
 * jupyter notebook --generate-config
-* jupyter notebook password
+* jupyter notebook password (also used to change the password)
 * nohup mkdir -p /opt/notebooks && jupyter notebook --notebook-dir=/opt/notebooks --ip='0.0.0.0' --port=8889 --no-browser --allow-root &
