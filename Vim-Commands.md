@@ -98,6 +98,10 @@
     
     L #Bottom of the screen
 
+    % #To jump to a matching opening or closing parenthesis, square bracket or a curly brace
+
+    v% #To visually select all the text in between opening or closing parenthesis, square bracket or a curly brace
+
     q: To access command history
 
     ggVG #Select All
