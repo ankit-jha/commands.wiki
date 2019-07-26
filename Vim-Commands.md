@@ -225,11 +225,26 @@
 
     :[range]s/search/replace/
     e.g.
-    :%s/search/replace/g #Search entire file and replace all occurences
+    :%s/search/replace/g #Search entire file and (g flag to) replace all occurences
 
 Search from line 8 to 10 file and replace all occurences
 
     :8,10 s/search/replace/g 
+
+#Count all the occurences of a word
+
+    :%s/pattern//gn  #Shows the number of times that pattern matches text in the current buffer
+
+Explanation:
+
+    %s
+        search the whole file
+    g
+        search globally
+    n
+        do not subsitute
+
+    :%s/pattern//n  #Shows the number of lines that pattern matches text in the current buffer
 
 #Search And List All Occurences (The grep tool was named after this command sequence)
 
