@@ -10,11 +10,12 @@
 
 ## Setting Up Jupyter Server
 
-* Ubuntu m/c with python3 installed
+* starting with an Ubuntu m/c with python3 installed
 * sudo apt-get install python3-pip
 * apt-get install virtualenv
 * virtualenv --python=python3  env
 * python3 -m pip install -U jupyter matplotlib numpy pandas scipy scikit-learn
 * jupyter notebook --generate-config
-* jupyter notebook password
-* nohup mkdir -p /opt/notebooks && jupyter notebook --notebook-dir=/opt/notebooks --ip='0.0.0.0' --port=8889 --no-browser --allow-root &
+* jupyter notebook password (also used to change the password)
+* nohup mkdir -p /opt/notebooks && jupyter notebook --notebook-dir=/opt/notebooks --ip='0.0.0.0' --port=8888 --no-browser --allow-root &> $(date +"%Y%m%dT%H%M%S")jupyter.log &
+* jupyter notebook stop [8888]
