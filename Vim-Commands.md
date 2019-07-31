@@ -227,9 +227,7 @@
     e.g.
     :%s/search/replace/g #Search entire file and (g flag to) replace all occurences
 
-Search from line 8 to 10 file and replace all occurences
-
-    :8,10 s/search/replace/g 
+    :8,10 s/search/replace/g #Search from line 8 to 10 file and replace all occurences
 
     :%s/,/\r/g #Search for commas and replace it with carriage return (move to the beginning of the new line)
 
