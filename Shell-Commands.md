@@ -71,4 +71,6 @@ EOF
 
  _nohup_ makes sure not to send hangup signals to background process. _&_ Runs the process in background 
 
+**nohup python script.py &> $(date +"%Y%m%dT%H%M%S").log &**
+
 **Delete files on time basis**
