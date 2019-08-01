@@ -53,6 +53,8 @@
 
     A # Move to the end of the line and switch to insert mode
 
+    { or } Jump between blank lines
+
     diw # (Delete Inside The Word) Delete the word at the cursor but preserve the space around it.
 
     daw # (Delete A The Word) Delete the word at the cursor and also the spaces around it.
@@ -94,9 +96,15 @@
 
     g$ goes to the end of the screen line (when a buffer line is wrapped across multiple screen lines)
 
-    H #Top of the screen
+    H #Move the cursor to the top of the screen
     
-    L #Bottom of the screen
+    L #Move the cursor to the bottom of the screen
+
+    zt #Move the current line to the top of the screen
+
+    zz #Move the current line to the middle of the screen
+
+    zt #Move the current line to the bottom of the screen
 
     % #To jump to a matching opening or closing parenthesis, square bracket or a curly brace
 
@@ -166,6 +174,16 @@
 #Reload vimrc
 
     :source ~/.vimrc
+
+#Using Buffers
+
+    :ls            - List all the buffers
+
+    :buf 4         - Go to buffer number 5
+
+    :b#            - Go to the last buffer visited
+
+    Ctrl-^         - Go to the last buffer visited (Keyboard shortcut)
 
 #Using Markers in the files
 
