@@ -65,7 +65,11 @@ setw is the alias of set-window-option
 
 **ctrl+a ctrl+d or ctrl+a :detach** #Detach from a screen
 
-**ctrl+b+space** #Sets the default layout
+**ctrl+b (** #Go to previous session
+
+**ctrl+b )** #Go to next session
+
+**ctrl+b L** #Go to last session
 
 ## Windows
 
@@ -86,6 +90,8 @@ setw is the alias of set-window-option
 **ctrl+b+,** #Rename the current window
 
 **ctrl+b+&** #Kill the current window (and all the panes in it)
+
+**ctrl+b+space** #Sets the default layout
 
 ## Panes
 
