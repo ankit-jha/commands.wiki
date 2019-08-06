@@ -16,11 +16,11 @@ setw is the alias of set-window-option
 
 **tmux new**   # Create a new session
 
+**tmux new-session -s dev OR tmux new -s dev**   # Create a new session with name dev
+
 **tmux ls** #List all sessions
 
 **tmux list-keys** # List all key bindings
-
-**tmux new-session -s dev OR tmux new -s dev**   # Create a new session with name dev
 
 **tmux -t dev select-window -t 1** 
 
