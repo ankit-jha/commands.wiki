@@ -288,6 +288,19 @@ Explanation:
     d
         delete the line
 
+#Copy all lines matching a pattern to register
+
+    qaq:g/pattern/y A
+
+Explanation:
+
+    qaq
+        	Clear register a
+    :g/pattern/
+        	Search the pattern globally
+    y A
+        	y A is an Ex command.It yanks the current line into register A (append to register a). 
+
 #Copy & The Paste Line Below or Above The Cursor
 
     yy p/P
