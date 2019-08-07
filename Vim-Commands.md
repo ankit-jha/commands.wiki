@@ -134,6 +134,7 @@
     zz # Move the page content to the center from the cursor location
     
     :echo expand("%:p") or  :echo %:p   # Shows absolute path of the file
+
     :echo expand("%:p:h")  " absolute path dirname
 
     :cal cursor(1,25) #Moves the cursor to given row and column
@@ -340,6 +341,22 @@ Explanation:
     :Vex (Split Vertically and show files in the current directory) 
     :Tex (Open a new tab and show files in the current directory) 
 
+#Setting the working directory
+
+    :lcd%:p:h #Sets the working directory to directory of the current file in the buffer
+
+Explanation:
+
+    % gives the name of the current file
+
+    %:p gives its full path
+
+    %:p:h gives its directory (the "head" of the full path)
+
+    :lcd- #Sets the working directory to last working directory value
+
+    :lcd! #Sets the working directory to global current working  directory
+
 #Copy & The Paste Multiple Lines Below/Above The Cursor
 
     Shift + v + J/K + p/P
@@ -397,7 +414,7 @@ Inserts text from a specified file into the current buffer
 
 You can also read in the output of shell applications
 
-    :r ! ls -1 /home/user/directory
+    :r ! ls -1 /home/user
 
 #Manage split windows in vim  
 
