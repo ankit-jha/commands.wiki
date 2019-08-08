@@ -18,7 +18,7 @@ cd $ML_PATH
 
 **source env/bin/activate** #Activate virtual env on Linux or MacOSX
 
-**python3 -m pip install -U jupyter matplotlib numpy pandas scipy scikit-learn** #Install jupyter and ds packages
+**python3 -m pip install -U jupyter matplotlib numpy pandas scikit-learn scipy** #Install jupyter and ds packages
 
 **jupyter notebook [--port=8888]** #Start local jupyter notebook
 
