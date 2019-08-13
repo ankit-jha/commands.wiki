@@ -252,6 +252,8 @@
 
     :%s/\n/,/g #Search for new line and replace it with comma
 
+    :%s//,/g #Search for the last search pattern (if present) and replace it with comma
+
 #Count all the occurences of a word
 
     :%s/pattern//gn  #Shows the number of times that pattern matches text in the current buffer
