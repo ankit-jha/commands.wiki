@@ -100,7 +100,7 @@
     
     L #Move the cursor to the bottom of the screen
 
-    zt #Move the current line to the top of the screen
+    zt #Move the current line (where cursor is located) to the top of the screen
 
     zz #Move the current line to the middle of the screen
 
@@ -129,9 +129,8 @@
     Ctrl-d # Move down half a page
 
     Ctrl-x + Ctrl-o # When in insert mode and have typed part of the word this will show variants for autocompletion.
-    Ctrl-p + Ctrl-n # To move up and down in auto completion variants
+    Ctrl-p / Ctrl-n # To move up and down in auto completion variants
 
-    zz # Move the page content to the center from the cursor location
     
     :echo expand("%:p") or  :echo %:p   # Shows absolute path of the file
 
@@ -139,17 +138,21 @@
 
     :cal cursor(1,25) #Moves the cursor to given row and column
 
-    :nohlsearch #Turns off the highlighting of searched terms
-    
-    :%d  #Delete All lines
+    :nohl[search] #Turns off the highlighting of searched terms
     
     :%j  #Join all the lines  
 
+    :%d  #Delete All lines
+    
     where
 
     : tells vi to go in command mode
     % means all the line
     d : delete
+
+    :8,$d  #Delete lines from line number 8 to last
+
+    :.,$d  #Delete lines from current cursor to last
 
 #Repeat last change
 
@@ -182,7 +185,11 @@
 
     :buf 4         - Go to buffer number 5
 
-    :b#            - Go to the last buffer visited
+    :bp            - Go to the previous buffer visited
+
+    :bn            - Go to the next buffer 
+
+    :b#            - Go to the last buffer
 
     Ctrl-^         - Go to the last buffer visited (Keyboard shortcut)
 
@@ -277,10 +284,6 @@ Explanation:
    
     :g/^$/d #Delete All Empty Lines
     
-    :8,$d  #Delete lines from line number 8 to last
-
-    :.,$d  #Delete lines from current cursor to last
-
 Explanation:
 
     g
@@ -290,6 +293,8 @@ Explanation:
     d
         delete the line
 
+    :v/pattern/d #Delete All Lines except the ones that match the pattern
+    
 #Copy all lines matching a pattern to register
 
     qaq:g/pattern/y A
