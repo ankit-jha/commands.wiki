@@ -445,13 +445,20 @@ You can also read in the output of shell applications
 
     :diffthis (turn on diff mode in opened file)
 
-Turn off diff
+    :diffoff in each pane to turn off diff
 
-    :diffoff in each pane
 
-    :diffget to merge 
+#Diff and Merging
 
-    :63diffget
+    ]c         – Jump to the next difference
+    [c         – Jump to the previous difference
+    do         – (diff obtain) bring changes from the other file to the current file
+    dp         – (diff put) send changes from the current file to the other file
+    diffupdate - updates the current diff view
+    zo         - open a folded section
+    zc         - fold a section
+    zM         - expand all the folded sections
+    zR         - fold all the sections
 
 #Windows explorer for vim
     
@@ -473,14 +480,6 @@ Turn off diff
     :w # Save the file
     :Nwrite scp://jarvis@localhost//tmp/message.txt # Using net write    
     
-#Diff and Merging
-
-    ]c – Jump to the next difference
-    [c – Jump to the previous difference
-    do – (diff obtain) bring changes from the other file to the current file
-    dp – (diff put) send changes from the current file to the other file
-    diffupdate - updates the current diff view
-
 Unix uses 0xA for a newline character. Windows uses a combination of two characters: 0xD 0xA. 0xD is the carriage return character. ^M happens to be the way vim displays 0xD.
 You c an remove all the ^M characters by running the following:
      
