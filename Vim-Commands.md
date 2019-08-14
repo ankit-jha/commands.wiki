@@ -465,10 +465,6 @@ You can also read in the output of shell applications
     zM         - expand all the folded sections
     zR         - fold all the sections
 
-#Windows explorer for vim
-    
-    :Explore 
-
 ## Remote editing of files
 
 ###  Opening file outside the vim editor
