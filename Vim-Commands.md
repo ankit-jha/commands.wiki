@@ -53,6 +53,20 @@
 
     A # Move to the end of the line and switch to insert mode
 
+    A 'word' is a sequence of all alphanumeric or punctuation signs
+
+    w # Move forward to the beginning of the next word
+
+    b # Move backward to the beginning of previous word
+
+    e # Move forward to the end of the next word
+
+    ge # Move backward to the end of the previous word
+
+    A 'WORD' is a sequence of any non-blank characters
+
+    W # Move to forward to the start of the word
+
     { or } Jump between blank lines
 
     diw # (Delete Inside The Word) Delete the word at the cursor but preserve the space around it.
