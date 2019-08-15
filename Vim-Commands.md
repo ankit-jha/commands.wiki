@@ -193,6 +193,14 @@
 
     Ctrl-^         - Go to the last buffer visited (Keyboard shortcut)
 
+    :bd            - Delete the current buffer 
+
+    :bd 4          - Delete the buffer 4
+
+    :sb 4          - Open buffer 4 in horizontal split window
+
+    :vert sb 4     - Open buffer 4 in vertical split window
+
 #Using Markers in the files
 
     :ma            - Mark current position with a
