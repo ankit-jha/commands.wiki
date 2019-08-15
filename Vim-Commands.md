@@ -363,9 +363,13 @@ Explanation:
 
 #Setting the working directory
 
-    :lcd%:p:h #Sets the working directory to directory of the current file in the buffer
+    :cd%:p:h #Sets the working directory to directory of the current file in the buffer (global current directory)
+
+    :lcd%:p:h #Sets the working directory of the current window only to directory of the current file in the buffer (local current directory)
 
 Explanation:
+
+    cd/lcd change directory/local change directory
 
     % gives the name of the current file
 
