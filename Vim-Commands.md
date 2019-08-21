@@ -81,6 +81,10 @@
 
     dFX # (Delete Till The Character) Delete backward up to and including character 'X'.
 
+    di( # Delete within the current parens
+    
+    di" # Delete the text between the quotes
+    
     x   # Delete current character
     
     dw  # Delete current word
@@ -91,10 +95,10 @@
 
     d$  # Delete to end of line
 
-    C   # Delete to end of line and change to insert mode
-
     d0  # Delete to beginning of line
 
+
+    C   # Delete to end of line and change to insert mode
 
     caw # Delete a word the cursor is currently on and switch to insert mode
 
