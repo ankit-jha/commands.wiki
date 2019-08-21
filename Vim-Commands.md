@@ -152,7 +152,7 @@
 
     :cal cursor(1,25) #Moves the cursor to given row and column
 
-    :nohl[search] #Turns off the highlighting of searched terms
+    :nohl #Turns off the highlighting of searched terms
     
     :%j  #Join all the lines  
 
@@ -192,6 +192,18 @@
 #Reload vimrc
 
     :source ~/.vimrc
+
+#Switching case of characters
+
+    g~             - Toggle case "HellO" to "hELLo"
+
+    gU             - Toggle case "HellO" to "HELLO"
+
+    gu             - Toggle case "HellO" to "hello"
+
+    gUU            - Change the current line to uppercase
+
+    guu            - Change the current line to lowercase
 
 #Using Buffers
 
@@ -358,9 +370,9 @@ Explanation:
 
 #Open multiple files from command line
 
-    vim -o a b c Starts vim with several files in a splitted window
+    vim -o a b c Starts vim with several files in horizontal splitted windows
 
-    vim -O a b c Starts vim with several files in a horizontal window
+    vim -O a b c Starts vim with several files in vertical splitted windows
 
     vim -p a b c Starts vim with several files in a tabs
 
@@ -460,7 +472,9 @@ Inserts text from a specified file into the current buffer
 
 You can also read in the output of shell applications
 
-    :r ! ls -1 /home/user
+    :r !ls -1 /home/user
+
+    :r !date
 
 #Manage split windows in vim  
 
