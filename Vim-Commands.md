@@ -269,6 +269,8 @@
 
     ?pattern       - search backward
 
+    Ctrl-g/Ctrl-t  - Used to jump to next/previous search while the focus is still in search box i.e /
+
     Ctrl-r + "   -  Ctrl R plus register to paste from (default register is ")
 
     Ctrl + r + Ctrl + w   -  Search the word under cursor
