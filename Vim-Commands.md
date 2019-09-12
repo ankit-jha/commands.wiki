@@ -486,6 +486,18 @@ You can also read in the output of shell applications
 
     Ctrl-w H/J/K/L will move the current window to the far left, bottom, top or right respectively like normal cursor navigation.
 
+#Scrolling Synchronously
+
+    :vs otherfile (open otherfile in vertical split screen)
+
+    :set scrollbind (turn on scrollbind  mode in original file)
+
+    Ctrl+w l/h  (switch to newly opened file)
+
+    :set scrollbind (turn on scrollbind  mode in opened file)
+
+    :set scb!  (Enter scb as an abbreviation for scrollbind, and the ! flag causes :set to toggle a boolean option)
+
 #Diff between two files
 
     :vs otherfile (open otherfile in vertical split screen)
