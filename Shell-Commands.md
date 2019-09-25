@@ -76,3 +76,9 @@ EOF
 _&>_ redirects stderr to the same output file as stdout which is in this case $(date +"%Y%m%dT%H%M%S").log 
 
 **Delete files on time basis**
+
+# ZSH Shell + OH MY ZSH
+
+**Option+RightArrowKey**  #Invokes forward-word widget
+
+
