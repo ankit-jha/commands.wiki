@@ -207,3 +207,8 @@ customize the commit message
     Any combination of the filter characters may be used.
 
     When * (All-or-none) is added to the combination, all paths are selected if there is any file that matches other criteria in the comparison; if there is no file that matches other criteria, nothing is selected.
+
+**.git/info/exclude** is a place where you can add files or folders to if you don't want to create a .gitignore file to share with others, you can create rules that are not committed with the repository. You can use this technique for locally-generated files that you don't expect other users to generate, such as files created by your editor.
+
+
+https://help.github.com/en/articles/ignoring-files#explicit-repository-excludes
