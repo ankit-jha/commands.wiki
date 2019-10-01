@@ -122,7 +122,7 @@
 
     zz #Move the current line to the middle of the screen
 
-    zt #Move the current line to the bottom of the screen
+    zb #Move the current line to the bottom of the screen
 
     % #To jump to a matching opening or closing parenthesis, square bracket or a curly brace
 
@@ -374,6 +374,14 @@ Explanation:
     P
         Paste the line above
 
+#Open File And Go To Specific Function or Line Number
+
+    vi +commandHere fileName
+
+    vi +LineNumber fileName #vi +546 functions
+
+    vi +/searchTermHere fileName #vi +/killproc functions
+
 #Open multiple files from command line
 
     vim -o a b c Starts vim with several files in horizontal splitted windows
@@ -554,8 +562,6 @@ Where ^M is entered by holding down Ctrl and typing v followed by m, and then re
 #uncommenting:
 
     visual block select with CTRL-V then x (delete the first symbol on the line)
-
-Please note uppercase I.
 
 #Delete a Block Of Text use visual line mode:
 
