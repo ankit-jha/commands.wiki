@@ -36,6 +36,8 @@
 
 **shuf -n 10 file.txt** #Sample and Display 10 lines from file.txt 
 
+**set -x** #Adding this option inside any script prints trace for all commands and helps in debugging
+
 **cmp file1 file2** #Compare two files
 
 **diff file1.txt file2.txt** #Shows difference between two files [(Usage)](https://www.computerhope.com/unix/udiff.htm)
@@ -75,7 +77,7 @@ EOF
 
 _&>_ redirects stderr to the same output file as stdout which is in this case $(date +"%Y%m%dT%H%M%S").log 
 
-**Delete files on time basis**
+**Delete files on time basis** ??
 
 # ZSH Shell + OH MY ZSH
 
