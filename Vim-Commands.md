@@ -277,6 +277,12 @@
 
     q/             - To access search history 
 
+#For adavnce searching after entering search mode by hitting /
+
+    /\vword1|word2|word3       - searches for all three words 
+
+    /word1\|word2\|word3       - searches for all three words 
+
 #For basic searching in the current line:
 
     fx       - search forward and move to character x
