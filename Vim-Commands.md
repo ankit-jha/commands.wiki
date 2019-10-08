@@ -352,7 +352,24 @@ Explanation:
     :g/pattern/
         	Search the pattern globally
     y A
-        	y A is an Ex command.It yanks the current line into register A (append to register a). 
+        	y A is an Ex command.It yanks the current line into register A (append to register a).
+
+ 
+#Add line number in front of every line
+
+    :%s/^/\=printf('%04d', line('.')) #Prints the line number in front of every line. This is useful if we want the line number reference of the copied pattern
+
+Explanation:
+
+    ^ 
+             			matches the start of every line
+
+    \= 
+             			replacement is the result of evaluated expression
+
+    printf('%04d', line('.'))
+             			formats the number of the current line: %04d inserts leading zeroes. 
+
 
 #Copy & The Paste Line Below or Above The Cursor
 
