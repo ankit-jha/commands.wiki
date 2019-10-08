@@ -261,13 +261,13 @@
 
     *              - search for word currently under cursor
 
-    \<node\>       - search exact word 'node'
-
 #For basic searching after entering search mode by hitting /
 
     /pattern       - search forward for pattern
 
     ?pattern       - search backward
+
+    /\<dev\>       - searches for exact word dev not dev_ or develop
 
     Ctrl-g/Ctrl-t  - Used to jump to next/previous search while the focus is still in search box i.e /
 
