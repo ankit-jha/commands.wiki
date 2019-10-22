@@ -36,3 +36,7 @@ Open R prompt
 [Installation](https://github.com/IRkernel/IRkernel#installation)
 
 How to add it to only one virtual environment. The above process adds it for the current user not current virtual environment ?
+
+**virtualenvwrapper**
+
+https://virtualenvwrapper.readthedocs.io/en/latest/command_ref.html
