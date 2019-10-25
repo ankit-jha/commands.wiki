@@ -213,7 +213,7 @@
 
     :ls            - List all the buffers
 
-    :buf 4         - Go to buffer number 5
+    :buf 4         - Go to buffer number 4
 
     :bp            - Go to the previous buffer visited
 
