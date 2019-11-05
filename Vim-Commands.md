@@ -86,6 +86,8 @@
     di" # Delete the text between the quotes
     
     x   # Delete current character
+
+    s   # Substitute current character
     
     dw  # Delete current word
     
