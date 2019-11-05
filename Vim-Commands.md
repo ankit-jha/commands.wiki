@@ -203,9 +203,9 @@
 
     g~             - Toggle case "HellO" to "hELLo"
 
-    gU             - Toggle case "HellO" to "HELLO"
+    gU             - Change to upper case "HellO" to "HELLO"
 
-    gu             - Toggle case "HellO" to "hello"
+    gu             - Change to lower case "HellO" to "hello"
 
     gUU            - Change the current line to uppercase
 
