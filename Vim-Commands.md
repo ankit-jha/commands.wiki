@@ -507,6 +507,10 @@ Explanation:
 
     :set more
 
+Execute a command directly from the editor :! command
+    
+    :! wc % Runs word count on the current file
+
 Inserts text from a specified file into the current buffer
 
     :r textfile
