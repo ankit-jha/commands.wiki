@@ -1,6 +1,6 @@
 # Vi Commands
 
-[Vim_cheatsheet](https://wincent.com/wiki/Vim_cheatsheet)
+[Vim cheatsheet](https://wincent.com/wiki/Vim_cheatsheet)
 
 ## vimrc settings
     
@@ -182,6 +182,14 @@
 
     The "@:" command repeats the last command-line change (a command invoked with ":", for example :s/old/new/). 
 
+#Switching to normal mode
+
+    Esc # Switch to normal mode
+
+    Ctrl-[  # Switch to normal mode
+
+    Ctrl-o  # Switch to insert normal mode. Allows you to switch from insert to normal mode for one normal mode command.
+
 #For opening and switching tabs in vim terminal
     
     Open tab: tabnew
@@ -194,7 +202,7 @@
 
 #For Accessing clipboard
 
-    <Ctrl>*
+    Ctrl-*
     In Windows, + and * are equivalent. In unix there is a subtle difference between + and *
 
 #Reload vimrc
@@ -587,12 +595,12 @@ Where ^M is entered by holding down Ctrl and typing v followed by m, and then re
     
 #commenting:
 
-    visual block select with CTRL-V then I# (insert # in the begining).
+    visual block select with Ctrl-V then I# (insert # in the begining).
     Then press Esc (give it a second), and it will insert a # character on all other selected lines.
 
 #uncommenting:
 
-    visual block select with CTRL-V then x (delete the first symbol on the line)
+    visual block select with Ctrl-V then x (delete the first symbol on the line)
 
 #Delete a Block Of Text use visual line mode:
 
