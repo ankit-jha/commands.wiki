@@ -289,7 +289,7 @@
 
     q/             - To access search history 
 
-#For adavnce searching after entering search mode by hitting /
+#For advance searching after entering search mode by hitting /
 
     /\vword1|word2|word3       - searches for all three words 
 
@@ -408,6 +408,12 @@ Explanation:
         Paste the line below
     P
         Paste the line above
+
+#Use vim to edit bash commands
+
+    Ctrl-x #Opens vim from current terminal for editing the command
+
+    Ctrl-e #Closes vim and paste the edited command on the terminal
 
 #Open File And Go To Specific Function or Line Number
 
