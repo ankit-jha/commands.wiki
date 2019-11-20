@@ -162,6 +162,8 @@
 
     :nohl #Turns off the highlighting of searched terms
     
+    J  #Join next line  
+
     :%j  #Join all the lines  
 
     :%d  #Delete All lines
@@ -411,9 +413,7 @@ Explanation:
 
 #Use vim to edit bash commands
 
-    Ctrl-x #Opens vim from current terminal for editing the command
-
-    Ctrl-e #Closes vim and paste the edited command on the terminal
+    Ctrl-x+Ctrl-e then you edit the command, save and quit, you're back to the prompt with the edited command
 
 #Open File And Go To Specific Function or Line Number
 
