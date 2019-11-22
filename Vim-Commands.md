@@ -45,6 +45,10 @@
 
     g_ moves to the last non-blank character of the line.
 
+    s # Deletes the character under the cursor and then enters insert mode
+
+    r # Replace the character under cursor in normal mode
+
     O # Open a new line above the current line and switch to insert mode 
 
     o # Open a new line below the current line and switch to insert mode 
