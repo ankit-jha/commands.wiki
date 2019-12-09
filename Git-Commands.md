@@ -155,6 +155,8 @@ customize the commit message
 
 **git diff HEAD~1 com/src/file.text** #Diff between current and previous version of file.txt
 
+**git difftool --tool=vimdiff com/src/file.text** #Side by Side Diff between current and previous version of file.txt
+
 **git commit --amend** #Amend the most recent commit message
 
 **git pull remote branch** #Fetches and merge commits from that remote branch.
