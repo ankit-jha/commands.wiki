@@ -217,7 +217,11 @@
 
 #Switching case of characters
 
-    g~             - Toggle case "HellO" to "hELLo"
+    ~              - Toggle case of the character under the cursor, or all visually-selected characters
+
+    g~w            - Toggle case from cursor to end of word
+
+    g~iw           - Toggle case of entire word
 
     gU             - Change to upper case "HellO" to "HELLO"
 
