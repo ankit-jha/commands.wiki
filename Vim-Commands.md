@@ -449,7 +449,7 @@ Explanation:
 
 #Open files directly from a url inside vim
 
-    :r !curl https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names
+    :r !curl -s https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names
 
 #Open files directly from the current directory
 
