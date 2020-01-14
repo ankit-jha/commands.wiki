@@ -419,6 +419,11 @@ Explanation:
     P
         Paste the line above
 
+#Use vim for calculations
+
+    While in insert mode hit Ctrl-r= this will open an expression register in form of a = sign on the command line.
+    Enter expressions to calculate e.g. =35*6 and hit Enter. This will insert calculated value at the insert cursor position.
+
 #Use vim to edit bash commands
 
     Ctrl-x+Ctrl-e then you edit the command, save and quit, you're back to the prompt with the edited command
@@ -449,7 +454,7 @@ Explanation:
 
 #Open files directly from a url inside vim
 
-    :r !curl https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names
+    :r !curl -s https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names
 
 #Open files directly from the current directory
 
