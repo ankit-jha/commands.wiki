@@ -61,6 +61,8 @@ setw is the alias of set-window-option
 
 **ctrl-a+[+[arrow-key]** # Copy Mode to scroll with arrow keys. Press q to quit scroll mode.
 
+**ctrl-a+[+ctrl-s** # Copy Mode Search. Press Ctrl-s then type the string to search for and press Enter. n(Fwd)/Shift-n(Rev) to search for the same string again.
+
 **ctrl-a d or ctrl-a :detach** #Detach from a session
 
 **ctrl-a d or ctrl+a :detach** #Detach from a screen
