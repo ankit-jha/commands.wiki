@@ -428,9 +428,13 @@ Explanation:
 
     Ctrl-x+Ctrl-e then you edit the command, save and quit, you're back to the prompt with the edited command
 
-#Open File And Go To Specific Function or Line Number
+#Open File And Execute A Command
 
-    vi +commandHere fileName
+    vi -c "command" fileName
+
+    vi -c "%s/old/new/" functions #iOpens vim and substitute word "old" with "new"
+
+#Open File And Go To Specific Function or Line Number
 
     vi +LineNumber fileName #vi +546 functions
 
