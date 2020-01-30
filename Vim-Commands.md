@@ -467,6 +467,12 @@ Explanation:
     :Vex (Split Vertically and show files in the current directory) 
     :Tex (Open a new tab and show files in the current directory) 
 
+#Display File Info
+
+    :CTRL-G #Displays the full name of the current file in the buffer
+
+    :1 CTRL-G #Displays the full path of the current file in the buffer
+
 #Setting the working directory
 
     :cd%:p:h #Sets the working directory to directory of the current file in the buffer (global current directory)
