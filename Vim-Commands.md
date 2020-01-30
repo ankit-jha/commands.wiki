@@ -281,7 +281,9 @@
 
     N              - repeat backward
 
-    *              - search for word currently under cursor
+    *              - forward search for word currently under cursor
+
+    #              - backward search for word currently under cursor
 
 #For basic searching after entering search mode by hitting /
 
@@ -432,7 +434,7 @@ Explanation:
 
     vi -c "command" fileName
 
-    vi -c "%s/old/new/" functions #iOpens vim and substitute word "old" with "new"
+    vi -c "%s/old/new/" functions #Opens vim and substitute word "old" with "new"
 
 #Open File And Go To Specific Function or Line Number
 
