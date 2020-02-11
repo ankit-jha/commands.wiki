@@ -159,6 +159,10 @@ customize the commit message
 
 **git commit --amend** #Amend the most recent commit message
 
+**git commit --amend HEAD~3** #Amend commit messages for last 3 commits
+
+[Understanding commit amends](https://stackoverflow.com/questions/17176859/amending-a-pushed-commit-message)
+
 **git pull remote branch** #Fetches and merge commits from that remote branch.
 
 **git pull --rebase remote branch** #Fetches and rebase commits from that remote branch.
