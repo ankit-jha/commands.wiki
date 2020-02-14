@@ -85,7 +85,7 @@
 
     dFX # (Delete Till The Character) Delete backward up to and including character 'X'.
 
-    di( # Delete within the current parens
+    di( # (Delete Inside The parentheses) Delete within the current parentheses
     
     di" # Delete the text between the quotes
     
@@ -135,6 +135,8 @@
     % #To jump to a matching opening or closing parenthesis, square bracket or a curly brace
 
     v% #To visually select all the text in between opening or closing parenthesis, square bracket or a curly brace
+
+    vi( # (Select Inside The parentheses) Select within the current parentheses
 
     q: To access command history
 
