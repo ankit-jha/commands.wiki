@@ -438,11 +438,15 @@ Explanation:
 
     vi -c "%s/old/new/" functions #Opens vim and substitute word "old" with "new"
 
-#Open File And Go To Specific Function or Line Number
+#Open File And Go To Specific Line Number Or Line With A Specific Pattern
 
     vi +LineNumber fileName #vi +546 functions
 
-    vi +/searchTermHere fileName #vi +/killproc functions
+    vi +/searchTermHere fileName
+
+    vi +/proc functions.txt #Searches for word proc when opening the file
+
+    vi +/"kill proc" functions.txt #Searches for "kill proc" when opening the file
 
 #Open multiple files from command line
 
