@@ -594,6 +594,13 @@ You can also read in the output of shell applications
 
     :diffoff in each pane to turn off diff
 
+    vert diffsplit otherfile (Diff file in single step)
+
+#Diff between portion of (different or same) files
+
+    $vimdiff <(sed -n '3,33p' file1.py) <(sed -n '30,60p' file2.py)
+
+Uses combination of vimdiff and sed for comparing parts of two different or same files
 
 #Diff and Merging
 
