@@ -22,7 +22,9 @@
 
 **nc -zv 192.168.1.15 22** #Check if the port 22 is open on machine 192.168.1.15
 
-**curl -o /path/to/local/file http://url.com** #Save a file to local system from web
+**curl -o /path/to/local/mywork.py http://url.com/work.py** #Save a file to local system from web in the given directory with name mywork.py
+
+**curl -O http://url.com/work.py** #Save a file to local system from web with the remote name work.py
 
 **import sys; sys.ps1 = '\033[01;33m>>>\033[00m'** #Colors the python prompt
 
