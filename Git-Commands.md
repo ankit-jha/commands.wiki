@@ -44,7 +44,7 @@
 
 **git fetch --all --prune** #Prunes all the obsolete remote tracking branches on local
 
-**git branch --set-upstream-to=origin/branch new_branch** #Sets up tracking for new_branch with remote origin/branch 
+**git branch --set-upstream-to=origin/branch local_branch** #Sets up tracking for local_branch with remote origin/branch 
 
 ## Checkout commands
 
