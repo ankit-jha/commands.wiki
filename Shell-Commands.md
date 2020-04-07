@@ -81,6 +81,8 @@ _&>_ redirects stderr to the same output file as stdout which is in this case $(
 
 **ctrl-u** #Clear long commands on the terminal 
 
+**alias wr="cd /var/www/html"** #Create an alias. To save aliases permanently, add them in user’s shell configuration profile file e.g.ZSH – ~/.zshrc
+
 **Delete files on time basis** ??
 
 # ZSH Shell + OH MY ZSH
