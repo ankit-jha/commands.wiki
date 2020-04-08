@@ -1,3 +1,5 @@
+![](https://jupyter.readthedocs.io/en/latest/_images/notebook_components.png)
+
 ## Help Commands
 
 **Shift-Tab** #Quick reference
