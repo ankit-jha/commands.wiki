@@ -2,6 +2,8 @@ Welcome to the commands wiki!
 
 [Git Commands](https://github.com/ankit-jha/commands/wiki/Git-Commands)
 
+[Jupyter Notebook](https://github.com/ankit-jha/commands/wiki/Jupyter-Notebook)
+
 [Vim Commands](https://github.com/ankit-jha/commands/wiki/Vim-Commands)
 
 [HomeBrew Commands](https://github.com/ankit-jha/commands/wiki/Homebrew-Commands)
