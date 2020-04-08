@@ -4,6 +4,8 @@ Welcome to the commands wiki!
 
 [Jupyter Notebook](https://github.com/ankit-jha/commands/wiki/Jupyter-Notebook)
 
+[Python Virtual Environment](https://github.com/ankit-jha/commands/wiki/Python-Virtual-Environment)
+
 [Vim Commands](https://github.com/ankit-jha/commands/wiki/Vim-Commands)
 
 [HomeBrew Commands](https://github.com/ankit-jha/commands/wiki/Homebrew-Commands)
