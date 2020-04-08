@@ -19,3 +19,26 @@
 * jupyter notebook password (also used to change the password)
 * nohup mkdir -p /opt/notebooks && jupyter notebook --notebook-dir=/opt/notebooks --ip='0.0.0.0' --port=8888 --no-browser --allow-root &> $(date +"%Y%m%dT%H%M%S")jupyter.log &
 * jupyter notebook stop [8888]
+
+## Managing Jupyter Kernels
+
+### Add the virtualenv as a jupyter kernel
+
+* Activate the virtualenv `source your-venv/bin/activate`
+* Install jupyter in the virtualenv `pip install jupyter`
+* Add the virtualenv as a jupyter kernel `ipython kernel install --name "local-venv" --user`
+
+### List Kernels
+
+* `jupyter kernelspec list`
+
+### Remove Kernel
+
+* `jupyter kernelspec remove <kernel-name>`
+
+### Change Kernel Name
+
+* Use `jupyter kernelspec list` to see the folder the kernel is located in
+
+* In that folder, open up file kernel.json and edit option "display_name"
+
