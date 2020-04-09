@@ -277,6 +277,26 @@
 
 [Tips Markers](https://www.linux.com/news/vim-tips-moving-around-using-marks-and-jumps)
 
+#Using tags in vim
+
+     Install universal-ctags
+     
+     Create tags file at the root of the project  
+     ctags -R 
+     ctags -R -f ./.git/tags
+
+     Ctrl-[        - Jump to the tag underneath the cursor
+
+     Ctrl-t        - Jump back in the tag stack
+
+     :ts <tag> <RET> Search for a particular tag
+     
+     :tn Go to the next definition for the last tag
+     
+     :tp Go to the previous definition for the last tag
+     
+     :ts List all of the definitions of the last tag
+
 #For basic searching inside the vim window:
 
     n              - repeat forward search
