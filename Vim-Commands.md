@@ -297,6 +297,8 @@
      
      :ts List all of the definitions of the last tag
 
+[Tips tags](https://andrew.stwrt.ca/posts/vim-ctags/)
+
 #For basic searching inside the vim window:
 
     n              - repeat forward search
