@@ -144,9 +144,11 @@
 
     u # Undo
 
+    :[v]new # Create vertical/horizontal split windows with new file
+
     Ctrl-r # Redo
 
-    Ctrl-w, Up Arrow # Move between split windows
+    Ctrl-w +  h/j/k/l # Move between split windows
 
     Ctrl-b # Move up a page
 
@@ -271,7 +273,7 @@
 
     '.             - Moves the cursor to the line where the last edit was made.
 
-    Ctrl-o         - Moves the cursor to the last jump.
+    Ctrl-o         - Moves the cursor to the last(older) jump.
 
     Ctrl-i         - Moves the cursor to the previous jump.
 
