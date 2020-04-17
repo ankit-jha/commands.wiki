@@ -259,7 +259,7 @@
 
 #Using Markers in the files
 
-    :ma            - Mark current position with a
+    ma            - Mark current position with a
 
     'a             - Move to line with mark a
 
