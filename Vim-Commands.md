@@ -103,7 +103,6 @@
 
     d0  # Delete to beginning of line
 
-
     C   # Delete to end of line and change to insert mode
 
     caw # Delete a word the cursor is currently on and switch to insert mode
@@ -572,6 +571,12 @@ Explanation:
     " any other commands
     :redir END
  
+#Set Unwrap\Wrap
+
+    :set nowrap
+
+    :set wrap
+
 #Set Paging
 
     :set more
