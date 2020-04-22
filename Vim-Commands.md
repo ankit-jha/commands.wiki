@@ -640,8 +640,8 @@ Uses combination of vimdiff and sed for comparing parts of two different or same
     diffupdate - updates the current diff view
     zo         - open a folded section
     zc         - fold a section
-    zM         - expand all the folded sections
-    zR         - fold all the sections
+    zM         - Close all folds (Fold More)
+    zR         - Open all folds (Fold Reduce)
 
 ## Remote editing of files
 
