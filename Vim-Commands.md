@@ -623,7 +623,7 @@ You can also read in the output of shell applications
 
     :diffoff in each pane to turn off diff
 
-    vert diffsplit otherfile (Diff file in single step)
+    :vert diffsplit otherfile (Diff file in single step)
 
 #Diff between portion of (different or same) files
 
@@ -637,7 +637,7 @@ Uses combination of vimdiff and sed for comparing parts of two different or same
     [c         – Jump to the previous difference
     do         – (diff obtain) bring changes from the other file to the current file
     dp         – (diff put) send changes from the current file to the other file
-    diffupdate - updates the current diff view
+    du         - (diff update) updates the current diff view
     zo         - open a folded section
     zc         - fold a section
     zM         - Close all folds (Fold More)
