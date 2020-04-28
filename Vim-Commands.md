@@ -300,6 +300,8 @@
 
 [Tips tags](https://andrew.stwrt.ca/posts/vim-ctags/)
 
+[Browsing Programs With tags](https://vim.fandom.com/wiki/Browsing_programs_with_tags)
+
 #For basic searching inside the vim window:
 
     n              - repeat forward search
