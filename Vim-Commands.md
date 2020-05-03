@@ -31,47 +31,13 @@
 
 ## vi commands
 
-    gg # First Line
-    
-    G # Go to Last line
-
-    123G # Go To Line
-
-    0 moves to the start of the line.
-
-    $ moves to the end of the line.
-
-    ^ moves to the first non-blank character of the line.
-
-    g_ moves to the last non-blank character of the line.
-
     s # Deletes the character under the cursor and then enters insert mode
 
     r # Replace the character under cursor in normal mode
 
-    O # Open a new line above the current line and switch to insert mode 
+    x   # Delete current character
 
-    o # Open a new line below the current line and switch to insert mode 
-
-    I # Move to the beginning of the line and switch to insert mode
-
-    A # Move to the end of the line and switch to insert mode
-
-    A 'word' is a sequence of all alphanumeric or punctuation signs
-
-    w # Move forward to the beginning of the next word
-
-    b # Move backward to the beginning of previous word
-
-    e # Move forward to the end of the next word
-
-    ge # Move backward to the end of the previous word
-
-    A 'WORD' is a sequence of any non-blank characters
-
-    W # Move to forward to the start of the word
-
-    { or } Jump between blank lines
+    s   # Substitute current character
 
     diw # (Delete Inside The Word) Delete the word at the cursor but preserve the space around it.
 
@@ -88,10 +54,6 @@
     di( # (Delete Inside The parentheses) Delete within the current parentheses
     
     di" # Delete the text between the quotes
-    
-    x   # Delete current character
-
-    s   # Substitute current character
     
     dw  # Delete current word
     
@@ -117,22 +79,6 @@
 
     y$  #Yank from the cursor to the end of the line
 
-    g$ goes to the end of the screen line (when a buffer line is wrapped across multiple screen lines)
-
-    H #Move the cursor to the (H)ome/top of the screen
-    
-    M #Move the cursor to the (M)iddle of the screen
-    
-    L #Move the cursor to the (L)ast/bottom of the screen
-
-    zt #Move the current line (where cursor is located) to the top of the screen
-
-    zz #Move the current line to the middle of the screen
-
-    zb #Move the current line to the bottom of the screen
-
-    % #To jump to a matching opening or closing parenthesis, square bracket or a curly brace
-
     v% #To visually select all the text in between opening or closing parenthesis, square bracket or a curly brace
 
     vi( # (Select Inside The parentheses) Select within the current parentheses
@@ -146,16 +92,6 @@
     :[v]new # Create vertical/horizontal split windows with new file
 
     Ctrl-r # Redo
-
-    Ctrl-w +  h/j/k/l # Move between split windows
-
-    Ctrl-f # Move (f)orward a page
-
-    Ctrl-b # Move (b)ack a page
-
-    Ctrl-u # Move (u)p half a page
-
-    Ctrl-d # Move (d)own half a page
 
     Ctrl-x + Ctrl-o # When in insert mode and have typed part of the word this will show variants for autocompletion.
     Ctrl-p / Ctrl-n # To move up and down in auto completion variants
@@ -183,6 +119,79 @@
     :8,$d  #Delete lines from line number 8 to last
 
     :.,$d  #Delete lines from current cursor to last
+
+#Vi motions
+
+    gg # First Line
+    
+    G # Go to Last line
+
+    123G # Go To Line
+
+    0 moves to the start of the line.
+
+    $ moves to the end of the line.
+
+    ^ moves to the first non-blank character of the line.
+
+    g_ moves to the last non-blank character of the line.
+
+    g$ goes to the end of the screen line (when a buffer line is wrapped across multiple screen lines)
+
+    O # Open a new line above the current line and switch to insert mode 
+
+    o # Open a new line below the current line and switch to insert mode 
+
+    I # Move to the beginning of the line and switch to insert mode
+
+    A # Move to the end of the line and switch to insert mode
+
+
+    A 'word' is a sequence of all alphanumeric or punctuation signs
+
+    w # Move forward to the beginning of the next word
+
+    b # Move backward to the beginning of previous word
+
+    e # Move forward to the end of the next word
+
+    ge # Move backward to the end of the previous word
+
+    A 'WORD' is a sequence of any non-blank characters
+
+    W # Move to forward to the start of the word
+
+
+    ( or ) Jump between next and previous sentences
+
+    { or } Jump between next and previous paragraphs
+
+    % #Jump to a matching opening or closing parenthesis, square bracket or a curly brace
+
+
+    Ctrl-f # Move (f)orward a page
+
+    Ctrl-b # Move (b)ack a page
+
+    Ctrl-u # Move (u)p half a page
+
+    Ctrl-d # Move (d)own half a page
+
+
+    H #Move the cursor to the (H)igh/top of the screen
+    
+    M #Move the cursor to the (M)iddle of the screen
+    
+    L #Move the cursor to the (L)ow/bottom of the screen
+
+
+    zt #Move the current line (where cursor is located) to the top of the screen
+
+    zz #Move the current line to the middle of the screen
+
+    zb #Move the current line to the bottom of the screen
+
+    Ctrl-w +  h/j/k/l # Move between split windows
 
 #Repeat last change
 
