@@ -119,11 +119,11 @@
 
     g$ goes to the end of the screen line (when a buffer line is wrapped across multiple screen lines)
 
-    H #Move the cursor to the top of the screen
+    H #Move the cursor to the (H)ome/top of the screen
     
-    M #Move the cursor to the middle of the screen
+    M #Move the cursor to the (M)iddle of the screen
     
-    L #Move the cursor to the bottom of the screen
+    L #Move the cursor to the (L)ast/bottom of the screen
 
     zt #Move the current line (where cursor is located) to the top of the screen
 
@@ -149,17 +149,16 @@
 
     Ctrl-w +  h/j/k/l # Move between split windows
 
-    Ctrl-b # Move up a page
+    Ctrl-f # Move (f)orward a page
 
-    Ctrl-u # Move up half a page
+    Ctrl-b # Move (b)ack a page
 
-    Ctrl-f # Move down a page
+    Ctrl-u # Move (u)p half a page
 
-    Ctrl-d # Move down half a page
+    Ctrl-d # Move (d)own half a page
 
     Ctrl-x + Ctrl-o # When in insert mode and have typed part of the word this will show variants for autocompletion.
     Ctrl-p / Ctrl-n # To move up and down in auto completion variants
-
     
     :echo expand("%:p") or  :echo %:p   # Shows absolute path of the file
 
