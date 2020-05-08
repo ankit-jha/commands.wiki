@@ -65,9 +65,11 @@
 
     d0  # Delete to beginning of line
 
+
     C   # Delete to end of line and change to insert mode
 
     caw # Delete a word the cursor is currently on and switch to insert mode
+
 
     yaw # Yank a word the cursor is currently on
 
@@ -78,6 +80,7 @@
     yf.  #Yank from the cursor to the next .
 
     y$  #Yank from the cursor to the end of the line
+
 
     10i* #Insert * 10 times at the current cursor position
 
@@ -96,7 +99,7 @@
     Ctrl-r # Redo
 
     Ctrl-x + Ctrl-o # When in insert mode and have typed part of the word this will show variants for autocompletion.
-    Ctrl-p / Ctrl-n # To move up and down in auto completion variants
+    Ctrl-p / Ctrl-n # To move to previous and to next item in auto completion variants
     
     :echo expand("%:p") or  :echo %:p   # Shows absolute path of the file
 
@@ -367,6 +370,8 @@
     :%s/\n/,/g #Search for new line and replace it with comma
 
     :%s//,/g #Search for the last search pattern (if present) and replace it with comma
+
+    :%s//\r&/g #Search for the last search pattern (if present) and replace it with (\r) newline and the (&) search hit
 
 #Count all the occurences of a word
 
