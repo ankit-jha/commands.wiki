@@ -249,25 +249,27 @@
 
 #Using Buffers
 
-    :ls            - List all the buffers
+    :ls              - List all the buffers
 
-    :buf 4         - Go to buffer number 4
+    :buf 4           - Go to buffer number 4
 
-    :bp            - Go to the previous buffer visited
+    :bp              - Go to the previous buffer visited
 
-    :bn            - Go to the next buffer 
+    :bn              - Go to the next buffer 
 
-    :b#            - Go to the last buffer
+    :b#              - Go to the last buffer
 
-    Ctrl-^         - Go to the last buffer visited (Keyboard shortcut)
+    Ctrl ^           - Go to the last buffer visited (Keyboard shortcut)
 
-    :bd            - Delete the current buffer 
+    :bd              - Delete the current buffer 
 
-    :bd 4          - Delete the buffer 4
+    :bd 4            - Delete the buffer 4
 
-    :sb 4          - Open buffer 4 in horizontal split window
+    :sb 4            - Open buffer 4 in horizontal split window
 
-    :vert sb 4     - Open buffer 4 in vertical split window
+    :vert sb 4       - Open buffer 4 in vertical split window
+
+    :on[ly]/Ctrl-W o - Make the current buffer/window the only one on the screen.
 
 #Using Markers in the files
 
