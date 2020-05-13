@@ -317,6 +317,12 @@
 
 [Browsing Programs With tags](https://vim.fandom.com/wiki/Browsing_programs_with_tags)
 
+### Using folds
+
+	:set foldmethod=indent  - Setup folding using indents. Works with python language
+
+	:set foldnestmax=2      - Setup maximum nested folds to 2. With python this only folds Classes and methods
+
 ### For basic searching inside the vim window:
 
     n              - repeat forward search
