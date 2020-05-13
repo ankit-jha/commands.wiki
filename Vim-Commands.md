@@ -125,7 +125,7 @@
 
     :.,$d  #Delete lines from current cursor to last
 
-#Vi motions
+## Vi motions
 
     gg # First Line
     
@@ -198,13 +198,13 @@
 
     Ctrl-w +  h/j/k/l # Move between split windows
 
-#Repeat last change
+### Repeat last change
 
     The "." command repeats the last change made in normal mode. For example, if you press dw to delete a word, you can then press . to     delete another word (. is dot, aka period or full stop).
 
     The "@:" command repeats the last command-line change (a command invoked with ":", for example :s/old/new/). 
 
-#Switching to normal mode
+### Switching to normal mode
 
     Esc # Switch to normal mode
 
@@ -212,7 +212,7 @@
 
     Ctrl-o  # Switch to insert normal mode. Allows you to switch from insert to normal mode for one normal mode command.
 
-#For opening and switching tabs in vim terminal
+### For opening and switching tabs in vim terminal
     
     Open tab: tabnew
     
@@ -222,16 +222,16 @@
 
     Numbered tab: nnn g t
 
-#For Accessing clipboard
+### For Accessing clipboard
 
     Ctrl-*
     In Windows, + and * are equivalent. In unix there is a subtle difference between + and *
 
-#Reload vimrc
+### Reload vimrc
 
     :source ~/.vimrc
 
-#Switching case of characters
+### Switching case of characters
 
     ~              - Toggle case of the character under the cursor, or all visually-selected characters
 
@@ -247,7 +247,7 @@
 
     guu            - Change the current line to lowercase
 
-#Using Buffers
+### Using Buffers
 
     :ls              - List all the buffers
 
@@ -271,7 +271,7 @@
 
     :on[ly]/Ctrl-W o - Make the current buffer/window the only one on the screen.
 
-#Using Markers in the files
+### Using Markers in the files
 
     ma            - Mark current position with a
 
@@ -293,7 +293,7 @@
 
 [Tips Markers](https://www.linux.com/news/vim-tips-moving-around-using-marks-and-jumps)
 
-#Using tags in vim
+### Using tags in vim
 
      Install universal-ctags
      
@@ -317,7 +317,7 @@
 
 [Browsing Programs With tags](https://vim.fandom.com/wiki/Browsing_programs_with_tags)
 
-#For basic searching inside the vim window:
+### For basic searching inside the vim window:
 
     n              - repeat forward search
 
@@ -327,7 +327,7 @@
 
     #              - backward search for word currently under cursor
 
-#For basic searching after entering search mode by hitting /
+### For basic searching after entering search mode by hitting /
 
     /pattern       - search forward for pattern
 
@@ -343,13 +343,13 @@
 
     q/             - To access search history 
 
-#For advance searching after entering search mode by hitting /
+### For advance searching after entering search mode by hitting /
 
     /\vword1|word2|word3       - searches for all three words 
 
     /word1\|word2\|word3       - searches for all three words 
 
-#For basic searching in the current line:
+### For basic searching in the current line:
 
     fx       - search forward and move to character x
 
@@ -359,7 +359,7 @@
 
     ,        - repeat search in opposite direction
 
-#Search and Replace:
+### Search and Replace:
 
     :[range]s/search/replace/
     e.g.
@@ -375,7 +375,7 @@
 
     :%s//\r&/g #Search for the last search pattern (if present) and replace it with (\r) newline and the (&) search hit
 
-#Count all the occurences of a word
+### Count all the occurences of a word
 
     :%s/pattern//gn  #Shows the number of times that pattern matches text in the current buffer
 
@@ -390,7 +390,7 @@ Explanation:
 
     :%s/pattern//n  #Shows the number of lines that pattern matches text in the current buffer
 
-#Search And List All Occurences (The grep tool was named after this command sequence)
+### Search And List All Occurences (The grep tool was named after this command sequence)
 
     :g/pattern/p
     
@@ -409,7 +409,7 @@ Explanation:
 
     :v/pattern/d #Delete All Lines except the ones that match the pattern
     
-#Copy all lines matching a pattern to register
+### Copy all lines matching a pattern to register
 
     qaq:g/pattern/y A
 
@@ -423,7 +423,7 @@ Explanation:
         	y A is an Ex command.It yanks the current line into register A (append to register a).
 
  
-#Add line number in front of every line
+### Add line number in front of every line
 
     :%s/^/\=printf('%04d', line('.')) #Prints the line number in front of every line. This is useful if we want the line number reference of the copied pattern
 
@@ -439,7 +439,7 @@ Explanation:
              			formats the number of the current line: %04d inserts leading zeroes. 
 
 
-#Copy & The Paste Line Below or Above The Cursor
+### Copy & The Paste Line Below or Above The Cursor
 
     yy p/P
 
@@ -452,7 +452,7 @@ Explanation:
     P
         Paste the line above
 
-#Paste content from vim's registers in normal and visual mode
+### Paste content from vim's registers in normal and visual mode
 
     "x p/P
 
@@ -465,22 +465,22 @@ Explanation:
     P
         Paste the line above
 
-#Use vim for calculations
+### Use vim for calculations
 
     While in insert mode hit Ctrl-r= this will open an expression register in form of a = sign on the command line.
     Enter expressions to calculate e.g. =35*6 and hit Enter. This will insert calculated value at the insert cursor position.
 
-#Use vim to edit bash commands
+### Use vim to edit bash commands
 
     Ctrl-x+Ctrl-e then you edit the command, save and quit, you're back to the prompt with the edited command
 
-#Open File And Execute A Command
+### Open File And Execute A Command
 
     vi -c "command" fileName
 
     vi -c "%s/old/new/" functions #Opens vim and substitute word "old" with "new"
 
-#Open File And Go To Specific Line Number Or Line With A Specific Pattern
+### Open File And Go To Specific Line Number Or Line With A Specific Pattern
 
     vi +LineNumber fileName #vi +546 functions
 
@@ -490,7 +490,7 @@ Explanation:
 
     vi +/"kill proc" functions.txt #Searches for "kill proc" when opening the file
 
-#Open multiple files from command line
+### Open multiple files from command line
 
     vim -o a b c Starts vim with several files in horizontal splitted windows
 
@@ -498,32 +498,32 @@ Explanation:
 
     vim -p a b c Starts vim with several files in a tabs
 
-#Open multiple files from vim
+### Open multiple files from vim
 
     :args file1 file2 file3 |tab sall [Details](https://stackoverflow.com/questions/14755555/vim-tabe-multiple-files)
 
-#Open files directly from a url via standard input to vim
+### Open files directly from a url via standard input to vim
 
     curl https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names | vi -
 
-#Open files directly from a url inside vim
+### Open files directly from a url inside vim
 
     :r !curl -s https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names
 
-#Open files directly from the current directory
+### Open files directly from the current directory
 
     :Ex or :Explore 
     :Sex (Split Horizontally and show files in the current directory) 
     :Vex (Split Vertically and show files in the current directory) 
     :Tex (Open a new tab and show files in the current directory) 
 
-#Display File Info
+### Display File Info
 
     :CTRL-G #Displays the full name of the current file in the buffer
 
     :1 CTRL-G #Displays the full path of the current file in the buffer
 
-#Setting the working directory
+### Setting the working directory
 
     :cd%:p:h #Sets the working directory to directory of the current file in the buffer (global current directory)
 
@@ -543,7 +543,7 @@ Explanation:
 
     :lcd! #Sets the working directory to global current working  directory
 
-#Copy & The Paste Multiple Lines Below/Above The Cursor
+### Copy & The Paste Multiple Lines Below/Above The Cursor
 
     Shift + v + J/K + p/P
 
@@ -557,7 +557,7 @@ Explanation:
         Paste the lines below (p) or above (P) the cursor
 
 
-#Copy To Clipboard
+### Copy To Clipboard
 
 You should yank the text to the * or + registers:
 
@@ -582,7 +582,7 @@ Explanation:
     y to yank those lines
     + to copy to the system clipboard
 
-#Redirection
+### Redirection
 
     :redir @+
     :history
@@ -590,13 +590,13 @@ Explanation:
     " any other commands
     :redir END
  
-#Set Unwrap\Wrap
+### Set Unwrap\Wrap
 
     :set nowrap
 
     :set wrap
 
-#Set Paging
+### Set Paging
 
     :set more
 
@@ -614,11 +614,11 @@ You can also read in the output of shell applications
 
     :r !date
 
-#Manage split windows in vim  
+### Manage split windows in vim  
 
     Ctrl-w H/J/K/L will move the current window to the far left, bottom, top or right respectively like normal cursor navigation.
 
-#Scrolling Synchronously
+### Scrolling Synchronously
 
     :vs otherfile (open otherfile in vertical split screen)
 
@@ -630,7 +630,7 @@ You can also read in the output of shell applications
 
     :set scb!  (Enter scb as an abbreviation for scrollbind, and the ! flag causes :set to toggle a boolean option)
 
-#Diff between two files
+### Diff between two files
 
     :vs otherfile (open otherfile in vertical split screen)
 
@@ -644,13 +644,13 @@ You can also read in the output of shell applications
 
     :vert diffsplit otherfile (Diff file in single step)
 
-#Diff between portion of (different or same) files
+### Diff between portion of (different or same) files
 
     $vimdiff <(sed -n '3,33p' file1.py) <(sed -n '30,60p' file2.py)
 
 Uses combination of vimdiff and sed for comparing parts of two different or same files
 
-#Diff and Merging
+### Diff and Merging
 
     ]c         – Jump to the next difference
     [c         – Jump to the previous difference
@@ -662,7 +662,7 @@ Uses combination of vimdiff and sed for comparing parts of two different or same
     zM         - Close all folds (Fold More)
     zR         - Open all folds (Fold Reduce)
 
-## Remote editing of files
+### Remote editing of files
 
 ###  Opening file outside the vim editor
     $vim scp://user@server.com/filepath
@@ -685,16 +685,16 @@ You c an remove all the ^M characters by running the following:
 
 Where ^M is entered by holding down Ctrl and typing v followed by m, and then releasing Ctrl
     
-#commenting:
+### commenting:
 
     visual block select with Ctrl-V then I# (insert # in the begining).
     Then press Esc (give it a second), and it will insert a # character on all other selected lines.
 
-#uncommenting:
+### uncommenting:
 
     visual block select with Ctrl-V then x (delete the first symbol on the line)
 
-#Delete a Block Of Text use visual line mode:
+### Delete a Block Of Text use visual line mode:
 
     Put your cursor on the top line of the block of text/code to remove.
     Press V (That's capital "V" : Shift + v )
