@@ -14,11 +14,17 @@
 
 **git config -l**
 
+**git config --global alias.vimdiff difftool** #Sets `git vimdiff` as the alias for `difftool`
+
+**git config diff.tool vimdiff** #Sets vimdiff as the default diff tool
+
+**git config difftool.prompt false** #Disables the prompt to open the vimdiff
+
 **git config merge.tool vimdiff** #Sets git as the default merge tool
 
-**git config merge.conflictstyle diff3** #Display a common ancestor while merging
-
 **git config mergetool.prompt false** #Disables the prompt to open the vimdiff
+
+**git config merge.conflictstyle diff3** #Display a common ancestor while merging
 
 ## Tag commands
 
