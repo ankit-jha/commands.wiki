@@ -496,6 +496,10 @@ Explanation:
 
     vi +/"kill proc" functions.txt #Searches for "kill proc" when opening the file
 
+### Diff multiple files from command line
+
+    vim -d a b c Starts vim in diff mode with several files in horizontal splitted windows
+
 ### Open multiple files from command line
 
     vim -o a b c Starts vim with several files in horizontal splitted windows
@@ -504,11 +508,11 @@ Explanation:
 
     vim -p a b c Starts vim with several files in a tabs
 
-### Open multiple files from vim
+### Open multiple files from inside vim
 
     :args file1 file2 file3 |tab sall [Details](https://stackoverflow.com/questions/14755555/vim-tabe-multiple-files)
 
-### Open files directly from a url via standard input to vim
+### Open files directly from a url via standard input inside vim
 
     curl https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names | vi -
 
