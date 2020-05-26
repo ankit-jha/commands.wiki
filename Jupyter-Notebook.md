@@ -29,6 +29,7 @@
 * Activate the virtualenv `source your-venv/bin/activate`
 * Install jupyter in the virtualenv `pip install jupyter`
 * Add the virtualenv as a jupyter kernel `ipython kernel install --name "local-venv" --user`
+* Directly add virtualenv as a jupyter kernel `python -m ipykernel install --user --name <local-venv> --display-name "<name-of-your-kernel>"`
 
 ### List Kernels
 
