@@ -682,19 +682,19 @@ Uses combination of vimdiff and sed for comparing parts of two different or same
     :e scp://username@host.com/path/to/file
     e.g. scp://jarvis@remote-server.com//tmp/message.txt
     :Nread scp://jarvis@localhost//tmp/message.txt # Using net read
-    
+
 ###  Saving the file
     :set bt=acwrite # Setting buffer type to write
     :w # Save the file
-    :Nwrite scp://jarvis@localhost//tmp/message.txt # Using net write    
-    
+    :Nwrite scp://jarvis@localhost//tmp/message.txt # Using net write
+
 Unix uses 0xA for a newline character. Windows uses a combination of two characters: 0xD 0xA. 0xD is the carriage return character. ^M happens to be the way vim displays 0xD.
 You c an remove all the ^M characters by running the following:
      
      :%s/^M//g
 
 Where ^M is entered by holding down Ctrl and typing v followed by m, and then releasing Ctrl
-    
+
 ### commenting:
 
     visual block select with Ctrl-V then I# (insert # in the begining).
