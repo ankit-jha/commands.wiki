@@ -381,6 +381,8 @@
 
     :%s//\r&/g #Search for the last search pattern (if present) and replace it with (\r) newline and the (&) search hit
 
+[More Examples](https://vim.fandom.com/wiki/Search_and_replace#Details)
+
 ### Count all the occurences of a word
 
     :%s/pattern//gn  #Shows the number of times that pattern matches text in the current buffer
