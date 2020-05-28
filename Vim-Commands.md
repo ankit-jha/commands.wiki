@@ -323,7 +323,7 @@
 
 	:set foldnestmax=2      - Setup maximum nested folds to 2. With python this only folds Classes and methods
 
-### For basic searching inside the vim window:
+### For basic searching inside the current buffer:
 
     n              - repeat forward search
 
@@ -333,7 +333,7 @@
 
     #              - backward search for word currently under cursor
 
-### For basic searching after entering search mode by hitting /
+### For basic searching inside the current buffer after entering search mode by hitting /
 
     /pattern       - search forward for pattern
 
@@ -403,7 +403,7 @@ Explanation:
     :global/pattern/print
    
     :g/^$/d #Delete All Empty Lines
-    
+ 
 Explanation:
 
     g
@@ -414,7 +414,11 @@ Explanation:
         delete the line
 
     :v/pattern/d #Delete All Lines except the ones that match the pattern
-    
+
+### Using vimgrep
+
+    vimgrep calc **/* #Search calc in all the files recursively in the current working directory
+
 ### Copy all lines matching a pattern to register
 
     qaq:g/pattern/y A
