@@ -381,6 +381,8 @@
 
     :%s//\r&/g #Search for the last search pattern (if present) and replace it with (\r) newline and the (&) search hit
 
+    :%s/print\( .*\)/logging.info\(\1\)/gc #Search for print statements and replace with logging.info. \1 is reference to the group captured inside (.*)
+
 [More Examples](https://vim.fandom.com/wiki/Search_and_replace#Details)
 
 ### Count all the occurences of a word
