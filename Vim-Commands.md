@@ -421,9 +421,15 @@ Explanation:
 
 ### Using vimgrep
 
-    vimgrep calc **/* #Search calc in all the files recursively in the current working directory
+    :vimgrep calc * #Search calc in all the files in the current working directory
 
-    vimgrep calc **/*.py #Search calc in all the python files recursively in the current working directory
+    :vimgrep calc  a.txt b.txt c.txt #Search calc in all the given files
+    
+    :vimgrep calc *.py #Search calc in all the python files in the current working directory
+
+    :vimgrep calc **/* #Search calc in all the files recursively in the current working directory
+
+    :vimgrep calc **/*.py #Search calc in all the python files recursively in the current working directory
 
 ### Copy all lines matching a pattern to register
 
