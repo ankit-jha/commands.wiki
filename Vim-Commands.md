@@ -423,6 +423,8 @@ Explanation:
 
     vimgrep calc **/* #Search calc in all the files recursively in the current working directory
 
+    vimgrep calc **/*.py #Search calc in all the python files recursively in the current working directory
+
 ### Copy all lines matching a pattern to register
 
     qaq:g/pattern/y A
