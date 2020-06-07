@@ -445,6 +445,23 @@ Explanation:
         	y A is an Ex command.It yanks the current line into register A (append to register a).
 
  
+### Using simple macros
+
+    A sequence of commands recorded to a register 
+
+    q<letter><commands>q #Enter a macro
+
+    <number>@<letter> #Execute the macro <number> times (once by default)
+
+    Steps
+    qd 	start recording to register d
+    ... 	your complex series of commands
+    q 	stop recording
+    @d 	execute your macro
+    @@ 	execute your macro again
+
+[Details](https://vim.fandom.com/wiki/Macros)
+
 ### Add line number in front of every line
 
     :%s/^/\=printf('%04d', line('.')) #Prints the line number in front of every line. This is useful if we want the line number reference of the copied pattern
