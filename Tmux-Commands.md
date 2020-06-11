@@ -111,3 +111,5 @@ setw is the alias of set-window-option
 [Linux Copy Paste Setup](https://unix.stackexchange.com/q/67673/331866)
 
 https://tmuxcheatsheet.com/
+
+## Plugins
