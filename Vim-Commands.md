@@ -202,7 +202,7 @@
 
     The "." command repeats the last change made in normal mode. For example, if you press dw to delete a word, you can then press . to     delete another word (. is dot, aka period or full stop).
 
-    The "@:" command repeats the last command-line change (a command invoked with ":", for example :s/old/new/). 
+    The "@:" command repeats the last command-line change (a command invoked with ":", for example :s/old/new/). After the first repeat further repeats can be done with @@.
 
 ### Switching to normal mode
 
