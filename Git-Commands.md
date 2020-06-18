@@ -60,6 +60,8 @@
 
 **git checkout e459bce path/to/file** #Check out specific file from a commit
 
+**git checkout -b dev origin/dev** #Check out branches that exist on multiple remotes
+
 **git checkout --theirs path/to/file** #Resolving git conflict in favor of their changes after running git merge
 
 **git checkout --ours path/to/file** #Resolving git conflict in favor of our changes after running git merge
