@@ -385,6 +385,16 @@
 
 [More Examples](https://vim.fandom.com/wiki/Search_and_replace#Details)
 
+### Search and Replace Using Text Object:
+
+    Execute a regular search like /pattern
+
+    Use the keystroke cgn(text object) on the first result to replace it
+
+    Type n or N to go to the next result
+
+    Use . to replace the occurrence with the same replacement (or go to the next result if you want to keep it)
+
 ### Count all the occurences of a word
 
     :%s/pattern//gn  #Shows the number of times that pattern matches text in the current buffer
