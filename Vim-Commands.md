@@ -389,7 +389,7 @@
 
     Execute a regular search like /pattern
 
-    Use the keystroke cgn(text object) on the first result to replace it
+    Use the keystroke cgn on the first result to replace it
 
     Type n or N to go to the next result
 
