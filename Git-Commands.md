@@ -165,6 +165,8 @@ customize the commit message
 
 **git diff HEAD~1 com/src/file.text** #Diff between current and previous version of file.txt
 
+**git diff --name-only  upstream/dev path/to/folder** #Show name of the diff files for the given folder
+
 **git difftool --tool=vimdiff com/src/file.text** #Side by Side Diff between current and previous version of file.txt
 
 **git commit --amend** #Amend the most recent commit message
