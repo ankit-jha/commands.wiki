@@ -46,6 +46,8 @@
 
 **git branch -D dev1** #Forcefully deletes dev1 branch
 
+**git branch -u origin/dev** #Set (or change) a tracking relationship for your current HEAD branch
+
 **git push origin --delete dev1** #Deletes remote origin/dev1 branch
 
 **git fetch --all --prune** #Prunes all the obsolete remote tracking branches on local
