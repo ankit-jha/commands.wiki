@@ -1,30 +1,36 @@
 ## Config commands
 
+### Global Config commands
+
 **git config --global user.name "johndoe"**
 
 **git config --global user.email my_email@domain.com**
 
-**git config --global -e**
+**git config --global diff.tool vimdiff** #Sets vimdiff as the default diff tool for all git projects
+
+**git config --global difftool.prompt false** #Disables the prompt when opening vimdiff for all git projects
+
+**git config --global alias.vimdiff difftool** #Sets `git vimdiff` as the alias for `difftool`
+
+**git config --global -e** #Edit global configuration
+
+**git config --global -l** #List global configuration
+
+### Local Config commands
 
 **git config user.name "johndoe"** #Sets it for your local project folder.
 
 **git config user.email my_email@domain.com** #Sets it for your local project folder.
 
-**git config -e** 
+**git config -e** #Edit local configuration
 
-**git config -l**
+**git config -l** #List local configuration
 
-**git config --global alias.vimdiff difftool** #Sets `git vimdiff` as the alias for `difftool`
+**git config merge.tool vimdiff** #Sets git as the default merge tool for the current project
 
-**git config diff.tool vimdiff** #Sets vimdiff as the default diff tool
+**git config mergetool.prompt false** #Disables the prompt to open the vimdiff for the current project
 
-**git config difftool.prompt false** #Disables the prompt to open the vimdiff
-
-**git config merge.tool vimdiff** #Sets git as the default merge tool
-
-**git config mergetool.prompt false** #Disables the prompt to open the vimdiff
-
-**git config merge.conflictstyle diff3** #Display a common ancestor while merging
+**git config merge.conflictstyle diff3** #Display a common ancestor while merging for the current project
 
 ## Tag commands
 
