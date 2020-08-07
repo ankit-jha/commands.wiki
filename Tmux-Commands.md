@@ -104,6 +104,8 @@ setw is the alias of set-window-option
 
 **ctrl-a+ctrl+{** #Swaps pane
 
+**ctrl-a+;** #Switches to last pane
+
 ## Help
 
 **ctrl-a+?** #Show shortcuts
