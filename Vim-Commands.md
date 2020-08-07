@@ -671,6 +671,12 @@ You can also read in the output of shell applications
 
     Ctrl-w H/J/K/L will move the current window to the far left, bottom, top or right respectively like normal cursor navigation.
 
+    Ctrl-w | will zoom in the current window for vertical splits
+
+    Ctrl-w _ will zoom in the current window for horizontal splits
+
+    Ctrl-w = will zoom out the current window for vertical and horizontal splits
+
 ### Scrolling Synchronously
 
     :vs otherfile (open otherfile in vertical split screen)
