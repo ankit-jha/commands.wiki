@@ -198,6 +198,21 @@
 
     Ctrl-w +  h/j/k/l # Move between split windows
 
+    Mnemonic for scrolling
+    +-------------------------------+
+    ^                               |
+    |c-e (keep cursor)              |
+    |H(igh)             zt (top)    |
+    |                   ^           |
+    |           ze      |      zs   |
+    |M(iddle)  zh/zH <--zz--> zl/zL |
+    |                   |           |
+    |                   v           |
+    |L(ow)              zb (bottom) |
+    |c-y (keep cursor)              |
+    v                               |
+    +-------------------------------+
+
 ### Repeat last change
 
     The "." command repeats the last change made in normal mode. For example, if you press dw to delete a word, you can then press . to     delete another word (. is dot, aka period or full stop).
