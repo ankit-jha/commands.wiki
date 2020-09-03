@@ -14,6 +14,8 @@ setw is the alias of set-window-option
 
 ## tmux commands
 
+### Outside tmux session
+
 **tmux new**   # Create a new session
 
 **tmux new-session -s dev OR tmux new -s dev**   # Create a new session with name dev
@@ -31,6 +33,8 @@ setw is the alias of set-window-option
 **tmux kill-session -t dev** #Kill tmux dev session
 
 **tmux kill-server** #Kill tmux server, along with all sessions
+
+### Inside tmux session
 
 **ctrl-a %**  # Split panes vertically
 
@@ -93,6 +97,8 @@ setw is the alias of set-window-option
 **ctrl-a+c** #Create a new window for the current session
 
 **ctrl-a+,** #Rename the current window
+
+**ctrl-a+movew -r** #Renumber all windows
 
 **ctrl-a+&** #Kill the current window (and all the panes in it)
 
