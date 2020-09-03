@@ -237,6 +237,14 @@
 
     Numbered tab: nnn g t
 
+### Relocating and moving tabs in vim terminal
+    
+    tabm i #Move tab to position where i is a number denoting the position (starting from zero)
+
+    tabm +i #Move tab i positions to the right
+
+    tabm -i #Move tab i positions to the left
+
 ### For Accessing clipboard
 
     Ctrl-*
