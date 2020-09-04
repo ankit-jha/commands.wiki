@@ -141,6 +141,10 @@
 
     g_ moves to the last non-blank character of the line.
 
+    gj moves the cursor to the next screen line (when a buffer line is wrapped across multiple screen lines)
+
+    gk moves the cursor to the next screen line (when a buffer line is wrapped across multiple screen lines)
+
     g$ goes to the end of the screen line (when a buffer line is wrapped across multiple screen lines)
 
     O # Open a new line above the current line and switch to insert mode 
