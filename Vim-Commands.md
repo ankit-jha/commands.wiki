@@ -485,7 +485,12 @@ Explanation:
     y A
         	y A is an Ex command.It yanks the current line into register A (append to register a).
 
- 
+### Using builtin functions
+   
+    :sort u #Sort and remove duplicate lines
+
+    :%!uniq #Remove duplicate lines without sorting
+
 ### Using simple macros
 
     A sequence of commands recorded to a register 
