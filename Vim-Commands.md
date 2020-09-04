@@ -178,13 +178,17 @@
     % #Jump to a matching opening or closing parenthesis, square bracket or a curly brace
 
 
-    Ctrl-f # Move (f)orward a page
+    Ctrl-y #  Moves screen up one line
 
-    Ctrl-b # Move (b)ack a page
+    Ctrl-e #  Moves screen down one line
 
-    Ctrl-u # Move (u)p half a page
+    Ctrl-f # Move (f)orward one page, cursor to first line
 
-    Ctrl-d # Move (d)own half a page
+    Ctrl-b # Move (b)ack one page, cursor to last line
+
+    Ctrl-u # Moves cursor & screen (u)p half a page
+
+    Ctrl-d # Moves cursor & screen (d)own half a page
 
 
     H #Move the cursor to the (H)igh/top of the screen
