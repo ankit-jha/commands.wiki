@@ -221,6 +221,16 @@
     v                               |
     +-------------------------------+
 
+### Code Indenting
+
+    Normal mode
+    >> #Indents the current line
+    << #Unindents the current line 
+
+    Insert mode
+    Ctrl-T #Indents the current line
+    Ctrl-D #Unindents the current line 
+
 ### Repeat last change
 
     The "." command repeats the last change made in normal mode. For example, if you press dw to delete a word, you can then press . to     delete another word (. is dot, aka period or full stop).
