@@ -114,6 +114,10 @@ customize the commit message
 
 **git remote set-url origin new_url** #In case of migrated repos one can set the new remote with this command 
 
+**git remote update** #Updates all the remotes
+
+**git remote update --prune** #Updates all the remotes and prunes the deleted remotes
+
 ## Reset commands
 
 **git reset --hard origin/master** #This resets your local master in sync with remote branch origin/master
