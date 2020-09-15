@@ -397,7 +397,7 @@
     /word1\|word2\|word3       - searches for all three words 
 
     /<ctr-v>u201C              - searches for unicode character “ . Check more on vim help :help unicode
-    
+ 
 Explanation:
 
     /           - start search
