@@ -396,15 +396,15 @@
 
     /word1\|word2\|word3       - searches for all three words 
 
-    /<ctr-v>u201C              - searches for unicode character “ 
+    /<ctr-v>u201C              - searches for unicode character “ . Check more on vim help :help unicode
     
-				Explanation:
+Explanation:
 
-				    / 		- start search
-				    
-				    <Ctr-v>u    - init utf-8 code input
+    /           - start search
+    
+    <Ctr-v>u    - init utf-8 code input
 
-				    0303        - hex code combine character
+    201C        - hex code combine character
 
 ### For basic searching in the current line:
 
