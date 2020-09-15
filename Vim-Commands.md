@@ -390,11 +390,21 @@
 
     q/             - To access search history 
 
-### For advance searching after entering search mode by hitting /
+### For advance searching inside the current buffer after entering search mode by hitting /
 
     /\vword1|word2|word3       - searches for all three words 
 
     /word1\|word2\|word3       - searches for all three words 
+
+    /<ctr-v>u201C              - searches for unicode character “ 
+    
+				Explanation:
+
+				    / 		- start search
+				    
+				    <Ctr-v>u    - init utf-8 code input
+
+				    0303        - hex code combine character
 
 ### For basic searching in the current line:
 
