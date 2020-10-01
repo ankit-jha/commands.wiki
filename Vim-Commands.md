@@ -397,6 +397,8 @@
     /word1\|word2\|word3       - searches for all three words 
 
     /<ctr-v>u201C              - searches for unicode character “ . Check more on vim help :help unicode
+
+    ga or :as                  - get the ASCII or Unicode value of the character under the cursor by pressing ga in command mode or :as /:ascii on the command line. This displays the value of the current character in decimal, hex and octal. (Think "get ascii.")     
  
 Explanation:
 
