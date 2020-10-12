@@ -112,6 +112,8 @@ setw is the alias of set-window-option
 
 **ctrl-a+;** #Switches to last pane
 
+**ctrl-a+kill-pane -a -t 0** #Kill all(-a) panes except target(-t) pane 0
+
 ## Help
 
 **ctrl-a+?** #Show shortcuts
