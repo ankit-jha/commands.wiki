@@ -507,11 +507,23 @@ Explanation:
     y A
         	y A is an Ex command.It yanks the current line into register A (append to register a).
 
-### Using builtin functions
+### Using Your Buffer as Input to a Command
+
+    :[range]write !{cmd}
+
+    :'<,'>write !python
+
+[:h w_c](http://vimdoc.sourceforge.net/htmldoc/editing.html#:w_c)
+
+### Using filters
+
+    :{range}!{filter}
    
     :sort u #Sort and remove duplicate lines
 
     :%!uniq #Remove duplicate lines without sorting
+
+[:h !](http://vimdoc.sourceforge.net/htmldoc/change.html#!)
 
 ### Using simple macros
 
@@ -720,6 +732,8 @@ Inserts text from a specified file into the current buffer
     :r textfile
 
 You can also read in the output of shell applications
+
+    :read !{cmd}
 
     :r !ls -1 /home/user
 
