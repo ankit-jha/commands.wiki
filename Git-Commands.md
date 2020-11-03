@@ -66,6 +66,8 @@
 
 **git checkout -b dev_new** # Creates a new branch and switches to it
 
+**git checkout --track origin/dev** # Check out a remote tracking branch dev on origin(especially if there are two or more remotes with the same branch name e.g. upstream and origin)
+
 **git checkout e459bce path/to/file** #Check out specific file from a commit
 
 **git checkout -b dev origin/dev** #Check out branches that exist on multiple remotes
