@@ -32,6 +32,8 @@
 
 **echo "Hello!" > file.txt** #Overwrite Hello! to file.txt
 
+**echo "Hello!" | tee file.txt** #Writes the output both to the screen (stdout) and to the file 
+
 **wc -l file.txt** #Count the number of lines in file.txt (wc - Word Counter Unix Utility)
 
 **mkdir -p htg/{articles,images}** #Create directory htg and sub-directories articles,images
@@ -88,5 +90,3 @@ _&>_ redirects stderr to the same output file as stdout which is in this case $(
 # ZSH Shell + OH MY ZSH
 
 **Option+RightArrowKey**  #Invokes forward-word widget
-
-
