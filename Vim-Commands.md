@@ -1,4 +1,4 @@
-![](https://i.redd.it/sqipd5d2jc461.png)
+![Vim Strong](https://i.redd.it/sqipd5d2jc461.png)
 
 # Vi Commands
 
