@@ -1,3 +1,5 @@
+![](https://i.redd.it/sqipd5d2jc461.png)
+
 # Vi Commands
 
 [Vim cheatsheet](https://wincent.com/wiki/Vim_cheatsheet)
