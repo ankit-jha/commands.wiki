@@ -358,6 +358,14 @@
 
 [Browsing Programs With tags](https://vim.fandom.com/wiki/Browsing_programs_with_tags)
 
+### Using terminal inside vim
+
+     :term #Opens a new terminal in a new split window
+
+     :term cat build.log #Opens up a buffer with all the terminal codes interpreted(Colored Log Ouput)
+
+     ctrl+w :q #Close the terminal
+
 ### Using folds
 
 	:set foldmethod=indent  - Setup folding using indents. Works with python language
