@@ -132,6 +132,8 @@ customize the commit message
 
 **git log -5** #Shows last 5 commits
 
+**git log --oneline** #One line info about each commit
+
 **git log --author="developer name"** #Shows commits from a particular developer
 
 **git log --since="2 days ago"** #Shows commits from last two days
