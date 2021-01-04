@@ -202,6 +202,8 @@ customize the commit message
 
 **git add --patch** #Displays changes to be indexed(staged) in form chunks. Makes indexing process easy.
 
+**git submodule update --remote** #Update a git submodule from it's remote
+
 **git push -u origin dev_new**  #The first time that you push dev_new branch it creates a new remote branch and also sets it to track remote branch 'dev_new' from 'origin'.
 
 **git --no-ff** #The --no-ff flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a feature branch and groups together all commits that together added the feature
