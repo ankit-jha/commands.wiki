@@ -84,6 +84,8 @@ setw is the alias of set-window-option
 
 **ctrl-a :new-window -n dev** #Create a new window named dev while being inside the session
 
+**ctrl-a+f** #Find a window
+
 **ctrl-a+l** #Switch to the last window
 
 **ctrl-a+2** #Switch to window number 2
