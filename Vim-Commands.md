@@ -374,6 +374,12 @@
 
 	:set foldnestmax=2      - Setup maximum nested folds to 2. With python this only folds Classes and methods
 
+### Using folds for Json filetype
+
+	:set filetype=json      
+	:syntax on
+	:set foldmethod=syntax  - Setup folding using syntax. Works with json
+
 ### For basic searching inside the current buffer:
 
     n              - repeat forward search
