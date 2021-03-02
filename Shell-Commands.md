@@ -48,6 +48,8 @@
 
 **truncate -s 0 filename** #Empty contents of a file
 
+**ls *.json | xargs wc** #Using xargs to feed parameters in other commands [(Usage)](https://www.howtogeek.com/435164/how-to-use-the-xargs-command-on-linux/)
+
 **echo "245MB" | rev | cut -c 3- | rev** #rev command used to remove last two characters
 
 ```
