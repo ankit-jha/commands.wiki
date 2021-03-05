@@ -12,6 +12,8 @@
 
 **git config --global alias.vimdiff difftool** #Sets `git vimdiff` as the alias for `difftool`
 
+**git config --global difftool.trustExitCode true** #Allows to use `:cquit` command to exit the difftool
+
 **git config --global -e** #Edit global configuration
 
 **git config --global -l** #List global configuration
@@ -29,6 +31,8 @@
 **git config merge.tool vimdiff** #Sets git as the default merge tool for the current project
 
 **git config mergetool.prompt false** #Disables the prompt to open the vimdiff for the current project
+
+**git config mergetool.trustExitCode true** #Allows to use `:cquit` command to exit the mergetool
 
 **git config merge.conflictstyle diff3** #Display a common ancestor while merging for the current project
 
