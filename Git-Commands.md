@@ -175,6 +175,10 @@ customize the commit message
 
 **git stash apply** #Apply the most recent stashed changes
 
+**git stash apply stash@{1}** #Apply the second most recent stashed changes
+
+**git stash apply stash^{/local_project_changes}** #Apply the stashed changes with name
+
 **git stash pop** #Apply the most recent stashed changes and also drop the stash
 
 ## Vim-Fugitive Commit Workflow
