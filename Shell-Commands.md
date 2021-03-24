@@ -1,5 +1,7 @@
 **find -name "filename"**  #Find a file
 
+**find . -iname "*.log" -mtime -1h -print**  #Find *.log files in the current directory modified in last one hour and print
+
 **su -u dev**  #Change to user dev
 
 **whoami**  #Check whose the user
