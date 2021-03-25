@@ -574,7 +574,7 @@ Explanation:
              			formats the number of the current line: %04d inserts leading zeroes. 
 
 
-### Copy & The Paste Line Below or Above The Cursor
+### Copy & Paste The Line Below or Above The Cursor
 
     yy p/P
 
@@ -639,7 +639,9 @@ Explanation:
 
 ### Open multiple files from inside vim
 
-    :args file1 file2 file3 |tab sall [Details](https://stackoverflow.com/questions/14755555/vim-tabe-multiple-files)
+    :args file1 file2 file3 |tab sall 
+
+   [Details](https://stackoverflow.com/questions/14755555/vim-tabe-multiple-files)
 
 ### Open files directly from a url via standard input inside vim
 
