@@ -8,6 +8,8 @@
 
 **grep 'word' file.txt** #Find occurrences word in file.txt
 
+**grep 'word1\|word2' file.txt** #Find occurrence of word1 or word2  in file.txt
+
 **ls directory | wc -l**  #List the number of files in a directory 
 
 **ls directory/*.txt | wc -l**  #List the number of files with extension txt in the directory 
