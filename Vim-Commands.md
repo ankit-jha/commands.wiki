@@ -143,11 +143,17 @@
 
     g_ moves to the last non-blank character of the line.
 
-    gj moves the cursor to the next screen line (when a buffer line is wrapped across multiple screen lines)
+    gj and gk # Move cursor up and down to wrapped part of a line as if it is a different line. 
 
-    gk moves the cursor to the next screen line (when a buffer line is wrapped across multiple screen lines)
+    g0 and g$ # Same as previous but move cursor to the first and last letter of a wrapped line. 
+    
+    gf # Open highlighted text as file. 
 
-    g$ goes to the end of the screen line (when a buffer line is wrapped across multiple screen lines)
+    gq # Turn a long line into multiple lines. 
+
+    gJ # Conjoining lines without leaving spaces. 
+
+    g& # Rerun substitute command for all lines.
 
     O # Open a new line above the current line and switch to insert mode 
 
@@ -277,6 +283,8 @@
 ### Switching case of characters
 
     ~              - Toggle case of the character under the cursor, or all visually-selected characters
+
+    g~             - Toggle case for the whole line
 
     g~w            - Toggle case from cursor to end of word
 
