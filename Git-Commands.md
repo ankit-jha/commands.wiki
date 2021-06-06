@@ -42,6 +42,10 @@
 
 **git push origin v0.1** #Push the tag to remote
 
+**git fetch upstream --tags** # Fetch all tags from upstream remote
+
+**git fetch --all --tags** # Fetch all tags from all remotes
+
 ## Branch commands
 
 **git branch** #Shows all the local branches
@@ -60,7 +64,7 @@
 
 **git push origin --delete dev1** #Deletes remote origin/dev1 branch
 
-**git fetch --all --prune** #Prunes all the obsolete remote tracking branches on local
+**git fetch --all --prune** # Fetches all remotes and also Prunes all the obsolete remote tracking branches on local
 
 **git branch --set-upstream-to=origin/branch local_branch** #Sets up tracking for local_branch with remote origin/branch 
 
