@@ -566,6 +566,10 @@ Explanation:
 
 [Details](https://vim.fandom.com/wiki/Macros)
 
+### Execute macro in all the open buffers
+
+    :bufdo execute "normal @a" | write 
+
 ### Add line number in front of every line
 
     :%s/^/\=printf('%04d', line('.')) #Prints the line number in front of every line. This is useful if we want the line number reference of the copied pattern
