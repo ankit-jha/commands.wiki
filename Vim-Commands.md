@@ -147,6 +147,8 @@
 
     g0 and g$ # Same as previous but move cursor to the first and last letter of a wrapped line. 
     
+    gx # Open file under cursor using default OS application. 
+
     gf # Open highlighted text as file. 
 
     gq # Turn a long line into multiple lines. 
@@ -565,10 +567,6 @@ Explanation:
     @@ 	execute your macro again
 
 [Details](https://vim.fandom.com/wiki/Macros)
-
-### Execute macro in all the open buffers
-
-    :bufdo execute "normal @a" | write 
 
 ### Add line number in front of every line
 
