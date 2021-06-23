@@ -143,19 +143,11 @@
 
     g_ moves to the last non-blank character of the line.
 
-    gj and gk # Move cursor up and down to wrapped part of a line as if it is a different line. 
+    gj moves the cursor to the next screen line (when a buffer line is wrapped across multiple screen lines)
 
-    g0 and g$ # Same as previous but move cursor to the first and last letter of a wrapped line. 
-    
-    gx # Open file under cursor using default OS application. 
+    gk moves the cursor to the next screen line (when a buffer line is wrapped across multiple screen lines)
 
-    gf # Open highlighted text as file. 
-
-    gq # Turn a long line into multiple lines. 
-
-    gJ # Conjoining lines without leaving spaces. 
-
-    g& # Rerun substitute command for all lines.
+    g$ goes to the end of the screen line (when a buffer line is wrapped across multiple screen lines)
 
     O # Open a new line above the current line and switch to insert mode 
 
@@ -285,8 +277,6 @@
 ### Switching case of characters
 
     ~              - Toggle case of the character under the cursor, or all visually-selected characters
-
-    g~             - Toggle case for the whole line
 
     g~w            - Toggle case from cursor to end of word
 
@@ -560,13 +550,19 @@ Explanation:
     <number>@<letter> #Execute the macro <number> times (once by default)
 
     Steps
-    qd 	start recording to register d
-    ... 	your complex series of commands
-    q 	stop recording
-    @d 	execute your macro
-    @@ 	execute your macro again
+    qd                     start recording to register d
+    ...                      your complex series of commands
+    q                      stop recording
+    @d               	   execute your macro
+    @@               	   execute your macro again
+    :%normal @d            execute macro on the whole buffer
+    VG + :'<,'>normal @d   execute macro only on the selection 
 
 [Details](https://vim.fandom.com/wiki/Macros)
+
+### Execute macro in all the open buffers
+
+    :bufdo execute "normal @a" | write 
 
 ### Add line number in front of every line
 
