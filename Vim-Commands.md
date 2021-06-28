@@ -510,6 +510,24 @@ Explanation:
 
     :vimgrep calc **/*.py #Search calc in all the python files recursively in the current working directory
 
+### Copy all matches of a pattern to register
+
+    qaq
+
+    :%s/pattern/\=setreg('A', submatch(0), 'V')/n
+
+
+Explanation:
+
+    qaq
+        	                    Clear register a
+    :%s/pattern/
+        	                    Substitute the pattern
+    \=setreg('A', submatch(0), 'V')
+                                    Appends the register 'a' linewise 'V' with matched pattern values 
+    /n		 
+                                    The n flag will run the command in a sandbox so nothing will actually get replaced but the side effects of the statement will happen. 
+
 ### Copy all lines matching a pattern to register
 
     qaq:g/pattern/y A
