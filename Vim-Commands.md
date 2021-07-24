@@ -767,6 +767,12 @@ Explanation:
 
     :set more
 
+### Show executed commands
+
+    :set showcmd
+
+    :set noshowcmd
+
 Execute a command directly from the editor :! command
     
     :! wc % Runs word count on the current file
