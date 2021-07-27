@@ -148,6 +148,8 @@ customize the commit message
 
 **git log --grep="JRA-224:"** #Searches the commit message
 
+**git log --pretty=short -u -L <upperLimit>,<lowerLimit>:<path_to_filename>** #Searches the commit message
+
 ## Clean commands
 
 **git clean -f** #Removes untracked files from the directory
@@ -215,6 +217,8 @@ customize the commit message
 **git clone -b develop git@github.com:ankit-jha/commands.git** #Clone a specific branch
 
 **git add --patch** #Displays changes to be indexed(staged) in form chunks. Makes indexing process easy.
+
+**git ls-files** #Displays all the files currently part of the git repo. 
 
 **git submodule update --remote** #Update a git submodule from it's remote
 
