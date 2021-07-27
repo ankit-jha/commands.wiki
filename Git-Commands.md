@@ -220,6 +220,8 @@ customize the commit message
 
 **git ls-files** #Displays all the files currently part of the git repo. 
 
+**git grep "copyright"** #Search for term "copyright" in all the git files
+
 **git submodule update --remote** #Update a git submodule from it's remote
 
 **git push -u origin dev_new**  #The first time that you push dev_new branch it creates a new remote branch and also sets it to track remote branch 'dev_new' from 'origin'.
