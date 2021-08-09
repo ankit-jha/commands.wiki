@@ -187,6 +187,10 @@ customize the commit message
 
 **git stash pop** #Apply the most recent stashed changes and also drop the stash
 
+**git stash show -p stash{0}** #Show the patch for stash{0}
+
+**git stash -- file.txt** #Stashes only the given file.txt
+
 ## Vim-Fugitive Commit Workflow
 
 [Article](https://stackoverflow.com/questions/27340513/how-can-i-commit-files-currently-displayed-in-vim-with-fugitive)
