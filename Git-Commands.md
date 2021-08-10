@@ -80,6 +80,8 @@
 
 **git checkout -b dev origin/dev** #Check out branches that exist on multiple remotes
 
+**git checkout -- path/to/file(s)** #Checkouts only given file(s).
+
 **git checkout --theirs path/to/file** #Resolving git conflict in favor of their changes after running git merge
 
 **git checkout --ours path/to/file** #Resolving git conflict in favor of our changes after running git merge
@@ -223,6 +225,8 @@ customize the commit message
 **git add --patch** #Displays changes to be indexed(staged) in form chunks. Makes indexing process easy.
 
 **git ls-files** #Displays all the files currently part of the git repo. 
+
+**git ls-files -m** #Displays all the modified(and deleted) files 
 
 **git grep "copyright"** #Search for term "copyright" in all the git files
 
