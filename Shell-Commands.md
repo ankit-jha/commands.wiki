@@ -4,7 +4,9 @@
 
 **su -u dev**  #Change to user dev
 
-**sudo adduser userName** #Add new user
+**sudo adduser username** #Add new user
+
+**sudo usermod -aG sudo username** #Append(-a) user to sudo group(G)
 
 **whoami**  #Check whose the user
 
