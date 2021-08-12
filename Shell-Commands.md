@@ -4,6 +4,8 @@
 
 **su -u dev**  #Change to user dev
 
+**sudo adduser userName** #Add new user
+
 **whoami**  #Check whose the user
 
 **grep 'word' file.txt** #Find occurrences word in file.txt
