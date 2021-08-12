@@ -8,6 +8,8 @@
 
 **sudo usermod -aG sudo username** #Append(-a) user to sudo group(G)
 
+**chsh -s $(which zsh)** #Change the current user shell to zsh
+
 **whoami**  #Check whose the user
 
 **grep 'word' file.txt** #Find occurrences word in file.txt
