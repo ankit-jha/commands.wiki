@@ -42,6 +42,8 @@
 
 **git push origin v0.1** #Push the tag to remote
 
+**git tag --contains e459bce** #Show all the tags containing the commit e459bce
+
 **git fetch upstream --tags** # Fetch all tags from upstream remote
 
 **git fetch --all --tags** # Fetch all tags from all remotes
