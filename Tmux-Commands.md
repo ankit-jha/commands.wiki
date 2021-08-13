@@ -125,3 +125,6 @@ setw is the alias of set-window-option
 https://tmuxcheatsheet.com/
 
 ## Plugins
+
+[Tmux Plugins](https://github.com/tmux-plugins)
+
