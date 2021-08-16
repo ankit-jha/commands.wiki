@@ -44,6 +44,8 @@
 
 **git tag --contains e459bce** #Show all the tags containing the commit e459bce
 
+**git show tags/8.3.0:path/to/file** #Show the file in the tag 8.3.0
+
 **git fetch upstream --tags** # Fetch all tags from upstream remote
 
 **git fetch --all --tags** # Fetch all tags from all remotes
