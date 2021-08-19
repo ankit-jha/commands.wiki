@@ -58,6 +58,8 @@
 
 **diff file1.txt file2.txt** #Shows difference between two files [(Usage)](https://www.computerhope.com/unix/udiff.htm)
 
+**diff -qr dir1 dir2** #Shows difference(-q report only when files differ) between two directories and subdirectories(-r) 
+
 **truncate -s 0 filename** #Empty contents of a file
 
 **ls *.json | xargs wc** #Using xargs to feed parameters in other commands [(Usage)](https://www.howtogeek.com/435164/how-to-use-the-xargs-command-on-linux/)
