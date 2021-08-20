@@ -8,6 +8,8 @@
 
 **sudo usermod -aG sudo username** #Append(-a) user to sudo group(G)
 
+**newgrp sudo** #Refresh the user groups
+
 **chsh -s $(which zsh)** #Change the current user shell to zsh
 
 **whoami**  #Check whose the user
