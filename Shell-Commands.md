@@ -68,6 +68,13 @@
 
 **echo "245MB" | rev | cut -c 3- | rev** #rev command used to remove last two characters
 
+**general form of _here_ document**
+```
+command << delimiter
+document
+delimiter
+```
+
 ```
 $ cat <<EOF > print.sh 
 #!/bin/bash
