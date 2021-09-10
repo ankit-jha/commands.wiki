@@ -18,6 +18,12 @@
 
 **grep 'word1\|word2' file.txt** #Find occurrence of word1 or word2  in file.txt
 
+**grep -A1 'word' file.txt** #Find occurrences word in file.txt and print **word** and 1 line after the match
+
+**grep -B2 'word' file.txt** #Find occurrences word in file.txt and print **word** and 2 line before the match
+
+**grep -C3 'word' file.txt** #Find occurrences word in file.txt and print **word** and 3 line before and after the match
+
 **ls directory | wc -l**  #List the number of files in a directory 
 
 **ls directory/*.txt | wc -l**  #List the number of files with extension txt in the directory 
