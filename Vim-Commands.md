@@ -777,6 +777,17 @@ Execute a command directly from the editor :! command
     
     :! wc % Runs word count on the current file
 
+Execute commands to bulk rename multiple files
+
+    :ls | vim - #This will get the list of all files in the current folder
+
+    :%s/.*/mv -i '&' \L'&'/g #Substitute command will change each line to mv based rename command
+
+    '&' refers to the searched pattern
+    \L  changes all characters to lower case
+
+    :w !sh #Vim will write(execute) each command line one by one and rename all files
+
 Inserts text from a specified file into the current buffer
 
     :r textfile
