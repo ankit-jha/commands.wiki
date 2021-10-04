@@ -242,6 +242,10 @@ customize the commit message
 
 **git show e459bce** #Show changes done for particular commit
 
+**git show e459bce..68ceb70** #Show all changes done between two commits
+
+**git show e459bce..68ceb70 path/to/file** #Show all changes done between two commits for a particular file
+
 **git show e459bce --name-only** #Show changed files for particular commit
 
 **git merge dev** #Merges the dev into current branch
