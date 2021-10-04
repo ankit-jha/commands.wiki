@@ -156,6 +156,8 @@ customize the commit message
 
 **git log --pretty=short -u -L <upperLimit>,<lowerLimit>:<path_to_filename>** #Searches the commit message
 
+**git log --graph** #Visualize commit history in a graph
+
 ## Clean commands
 
 **git clean -f** #Removes untracked files from the directory
