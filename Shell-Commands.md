@@ -2,7 +2,7 @@
 
 **find . -iname "*.log" -mtime -1h -print**  #Find *.log files in the current directory modified in last one hour and print
 
-**su -u dev**  #Change to user dev
+**su - dev**  #Change to user dev
 
 **sudo adduser username** #Add new user
 
