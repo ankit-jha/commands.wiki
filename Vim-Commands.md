@@ -539,7 +539,23 @@ Explanation:
     qaq
         	Clear register a
     :g/pattern/
-        	Search the pattern globally
+        	Search the pattern
+    y A
+        	y A is an Ex command.It yanks the current line into register A (append to register a).
+
+### Copy lines above and below the matched pattern to a register
+
+    qaq
+    :g/pattern/-1,+3y A
+
+Explanation:
+
+    qaq
+        	Clear register a
+    :g/pattern/
+        	Search the pattern
+    -1,+3
+	        current line , -1 one line above and +3 lines below 
     y A
         	y A is an Ex command.It yanks the current line into register A (append to register a).
 
