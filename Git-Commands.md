@@ -48,6 +48,8 @@
 
 **git fetch upstream --tags** # Fetch all tags from upstream remote
 
+**git fetch upstream dev** # Fetch only dev branch from upstream remote
+
 **git fetch --all --tags** # Fetch all tags from all remotes
 
 ## Branch commands
