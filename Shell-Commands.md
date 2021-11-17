@@ -122,6 +122,10 @@ _&>_ redirects stderr to the same output file as stdout which is in this case $(
 
 **Option+RightArrowKey**  #Invokes forward-word widget
 
+# ripgrep
+
+**rg -l "gson"** #Show list of files having word "gson"
+
 # ffmpeg
 
 **ffmpeg -i input.mp4 -ss 00:06 -to 00:20 output.mp4** #Only keep video from 00:06 to 00:20 and save to output.mp4
