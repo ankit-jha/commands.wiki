@@ -108,6 +108,9 @@ customize the commit message
 
 **git diff --patch > some-modifications.patch** #Generates a patch file 
 
+**git diff --patch --staged > some-modifications.patch** #Generates a patch file from staged files
+
+**git diff --patch file1.txt src/ > some-modifications.patch** #Generates a patch file for file1.txt and changed files under src/ folder
 **git show --patch HEAD^ > some-modifications.patch** #Generates a patch for just the HEAD commit
 
 **git show --patch HEAD~3 > some-modifications.patch** #Generates a patch for the previous 3 commits from HEAD
