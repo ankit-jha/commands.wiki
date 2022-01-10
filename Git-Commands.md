@@ -233,6 +233,10 @@ customize the commit message
 
 **git clone -b develop git@github.com:ankit-jha/commands.git** #Clone a specific branch
 
+**git add .** #Adds files to index only from current and children folders
+
+**git add -u** #Adds modified/deleted files to the index
+
 **git add --patch** #Displays changes to be indexed(staged) in form chunks. Makes indexing process easy.
 
 **git ls-files** #Displays all the files currently part of the git repo. 
