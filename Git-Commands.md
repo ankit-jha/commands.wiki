@@ -119,6 +119,8 @@ customize the commit message
 
 **git apply -- some-modifications.patch** #Applies the patch as unstaged changes.
 
+**pbpaste | git apply -** #Applies the patch from clipboard
+
 **curl -L https://github.com/functions/pull/161.patch | git apply** #Applies a pull request #161 patch as unstaged changes 
 
 **git am some-modifications.patch** #Applies the patch as committed changes.
