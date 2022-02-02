@@ -667,6 +667,10 @@ Explanation:
 
     vi +/"kill proc" functions.txt #Searches for "kill proc" when opening the file
 
+### Sort the file without opening vim 
+
+    vi "+sort" "+wq" file.txt 
+
 ### Diff multiple files from command line
 
     vim -d a b c Starts vim in diff mode with several files in horizontal splitted windows
