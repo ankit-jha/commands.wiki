@@ -20,9 +20,9 @@
 
 ### Local Config commands
 
-**git config user.name "johndoe"** #Sets it for your local project folder.
+**git config user.name "ankit-jha"** #Sets it for your local project folder.
 
-**git config user.email my_email@domain.com** #Sets it for your local project folder.
+**git config user.email 6148327+ankit-jha@users.noreply.github.com** #Sets it for your local project folder.
 
 **git config -e** #Edit local configuration
 
