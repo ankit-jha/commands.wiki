@@ -129,3 +129,12 @@ _&>_ redirects stderr to the same output file as stdout which is in this case $(
 # ffmpeg
 
 **ffmpeg -i input.mp4 -ss 00:06 -to 00:20 output.mp4** #Only keep video from 00:06 to 00:20 and save to output.mp4
+
+**ffmpeg -f concat -i fileList.txt -c copy output.mp4** #Combine multiple files into one
+
+**fileList format**
+```bash
+cat fileList.txt
+file 'Workshop1.mp4'
+file 'Workshop2.mp4'
+```
