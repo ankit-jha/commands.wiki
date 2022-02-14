@@ -68,6 +68,8 @@
 
 **git branch -u origin/dev** #Set (or change) a tracking relationship for your current HEAD branch
 
+**git branch -r --list origin*** #List all the (-r)remote branches that have pattern origin*
+
 **git push origin --delete dev1** #Deletes remote origin/dev1 branch
 
 **git fetch --all --prune** # Fetches all remotes and also Prunes all the obsolete remote tracking branches on local
@@ -140,6 +142,8 @@ customize the commit message
 **git remote update** #Updates all the remotes
 
 **git remote update --prune** #Updates all the remotes and prunes the deleted remotes
+
+**git remote show upstream** #Gives information about the remote and it's branches 
 
 ## Reset commands
 
