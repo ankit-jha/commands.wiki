@@ -68,7 +68,11 @@
 
 **git branch -u origin/dev** #Set (or change) a tracking relationship for your current HEAD branch
 
-**git branch -r --list origin*** #List all the (-r)remote branches that have pattern origin*
+**git branch -r --list origin*** #List all the remote branches that have pattern origin*
+
+**git branch --sort=-committerdate**  # Get a list of Git branches, ordered by most recent commit
+
+**git branch --sort=committerdate**  # Get a list of Git branches, ordered by oldest commit 
 
 **git push origin --delete dev1** #Deletes remote origin/dev1 branch
 
