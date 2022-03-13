@@ -128,3 +128,5 @@ https://tmuxcheatsheet.com/
 
 [Tmux Plugins](https://github.com/tmux-plugins)
 
+**ctrl-a+I** #Install the plugins
+
