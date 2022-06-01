@@ -2,6 +2,8 @@
 
 **find . -iname "*.log" -mtime -1h -print**  #Find *.log files in the current directory modified in last one hour and print
 
+**find . -type f -name '*.log' -delete** #Find *.log files recursively and delete them
+
 **su - dev**  #Change to user dev
 
 **sudo adduser username** #Add new user
