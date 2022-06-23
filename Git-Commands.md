@@ -135,6 +135,8 @@ customize the commit message
 
 **git apply -R some-modifications.patch** #Reverts back unstaged patch changes
 
+**git show <rev> | git apply -R** #Reverse apply a patch from a commit revision.
+
 ## Remote commands
 
 **git remote rename origin new_origin**
