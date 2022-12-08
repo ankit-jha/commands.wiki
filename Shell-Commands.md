@@ -140,3 +140,11 @@ cat fileList.txt
 file 'Workshop1.mp4'
 file 'Workshop2.mp4'
 ```
+
+# youtube-dl
+
+**youtube-dl --format 'best[height<=?720,ext=mp4]' https://www.youtube.com/watch\?v\=Rz6racFuW_Q** #Download 720p or less mp4 video
+
+**youtube-dl --list-formats https://www.youtube.com/watch\?v\=Rz6racFuW_Q** #List all available formats
+
+**youtube-dl --yes-playlist https://www.youtube.com/watch\?v\=Rz6racFuW_Q** #Download the playlist, if the URL refers to a video and a playlist
