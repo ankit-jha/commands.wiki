@@ -232,6 +232,8 @@ customize the commit message
 
 **git commit --amend --author 'Ankit Jha \<ankit-jha@users.noreply.github.com\>' --no-edit** #Amend only the author of the most recent commit
 
+**git commit --amend --reset-author --no-edit** #Reset the author on the last commit. It will pick up any recent author(user.email) changes  
+
 **git commit --amend HEAD~3** #Amend commit messages for last 3 commits
 
 [Understanding commit amends](https://stackoverflow.com/questions/17176859/amending-a-pushed-commit-message)
