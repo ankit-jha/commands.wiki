@@ -4,7 +4,7 @@
 
 **git config --global user.name "johndoe"**
 
-**git config --global user.email my_email@domain.com**
+**git config --global user.email 6148327+ankit-jha@users.noreply.github.com**
 
 **git config --global diff.tool vimdiff** #Sets vimdiff as the default diff tool for all git projects
 
