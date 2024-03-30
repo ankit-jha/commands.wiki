@@ -226,6 +226,10 @@ customize the commit message
 
 **git diff --name-only  upstream/dev path/to/folder** #Show name of the diff files for the given folder
 
+**git diff origin/dev -- file.txt** #Diff between file.txt in the checked out branch vs file.txt present at remote origin/dev
+
+**git diff origin/dev origin/test -- file.txt** #Diff between file.txt present at remote origin/dev vs file.txt present at remote origin/test
+
 **git difftool --tool=vimdiff com/src/file.text** #Side by Side Diff between current and previous version of file.txt
 
 **git commit --amend** #Amend the most recent commit message
