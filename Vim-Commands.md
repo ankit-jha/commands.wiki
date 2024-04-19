@@ -101,6 +101,7 @@
     Ctrl-r # Redo
 
     Ctrl-x + Ctrl-o # When in insert mode and have typed part of the word this will show variants for autocompletion.
+
     Ctrl-p / Ctrl-n # To move to previous and to next item in auto completion variants
     
     :echo expand("%:p") or  :echo %:p   # Shows absolute path of the file
