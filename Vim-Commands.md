@@ -100,19 +100,6 @@
 
     Ctrl-r # Redo
 
-    Ctrl-x + Ctrl-o # When in insert mode and have typed part of the word this will show variants for autocompletion.
-
-    Ctrl-p / Ctrl-n # To move to previous and to next item in auto completion variants
-
-    Ctrl + ] # Tags file completion
-    Ctrl + d # Definition completion
-    Ctrl + f # Filename completion (based on files in $PWD)
-    Ctrl + i # Path pattern completion
-    Ctrl + k # Dictionary completion
-    Ctrl + l # Whole line completion
-    Ctrl + n # Keyword local completion
-    Ctrl + o # Omni completion completion
-    Ctrl + v # Command line completion
 
     
     :echo expand("%:p") or  :echo %:p   # Shows absolute path of the file
@@ -721,6 +708,28 @@ Explanation:
     :CTRL-G #Displays the full name of the current file in the buffer
 
     :1 CTRL-G #Displays the full path of the current file in the buffer
+
+### Autocomplete With Omni completion In Insert Mode
+
+    Ctrl-x + Ctrl-n/p # Keyword local completion
+
+    Ctrl-x + Ctrl-n/p # Select next/previous local completion
+    
+    Ctrl-x + Ctrl-o # Omni completion completion
+
+    Ctrl-x + Ctrl-] # Tags file completion
+
+    Ctrl-x + Ctrl-d # Definition completion
+
+    Ctrl-x + Ctrl-f # Filename completion (based on files in $PWD)
+
+    Ctrl-x + Ctrl-i # Path pattern completion
+
+    Ctrl-x + Ctrl-k # Dictionary completion
+
+    Ctrl-x + Ctrl-l # Whole line completion
+
+    Ctrl-x + Ctrl-v # Command line completion
 
 ### Setting the working directory
 
