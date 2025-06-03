@@ -666,6 +666,10 @@ Explanation:
 
     vi +/"kill proc" functions.txt #Searches for "kill proc" when opening the file
 
+### Reload the file 
+    
+    :e
+
 ### Sort the file without opening vim 
 
     vi "+sort" "+wq" file.txt 
