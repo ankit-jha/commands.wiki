@@ -90,6 +90,10 @@
 
 **git checkout e459bce path/to/file** #Check out specific file from a commit
 
+**git checkout stash@{0} -- path/to/tracked/file**  #Check out specific tracked file from the stash
+
+**git checkout stash@{0}^3 -- path/to/untracked/file**  #Check out specific untracked file from the stash
+
 **git checkout -b dev origin/dev** #Check out branches that exist on multiple remotes
 
 **git checkout -- path/to/file(s)** #Checkouts only given file(s).
