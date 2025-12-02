@@ -141,6 +141,16 @@ customize the commit message
 
 **git show <rev> | git apply -R** #Reverse apply a patch from a commit revision.
 
+## Bundle commands
+
+### Create a bundle to share full repo 
+
+**git bundle create backup.bundle main**
+
+### Unbundle
+
+***git clone backup.bundle <new directory>***
+
 ## Remote commands
 
 **git remote rename origin new_origin**
