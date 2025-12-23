@@ -700,6 +700,13 @@ Explanation:
 
     :r !curl -s https://archive.ics.uci.edu/ml/machine-learning-databases/url/url.names
 
+### Open file reference directly from inside vim
+
+    Position the cursor anywhere on the filename or path 
+    gf - Opens the file in the current window
+    Ctrl-w f — Opens the file in a horizontal split.
+    Ctrl-w gf — Opens the file in a new tab.
+
 ### Open files directly from the current directory
 
     :Ex or :Explore 
