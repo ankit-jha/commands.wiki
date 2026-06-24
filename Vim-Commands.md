@@ -660,6 +660,8 @@ Explanation:
 
     vi +LineNumber fileName #vi +546 functions
 
+    vi +$ proc.txt #Opens the proc.txt and moves the cursor to the end of the file
+
     vi +/searchTermHere fileName
 
     vi +/proc functions.txt #Searches for word proc when opening the file
